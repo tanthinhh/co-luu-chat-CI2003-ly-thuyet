@@ -1,5 +1,7 @@
 # Ôn Tập Lý Thuyết Cơ Lưu Chất (CI2003 – ĐH Bách Khoa TP.HCM)
 
+> 🌐 **Trang Web Ôn Tập & Thi Thử Trắc Nghiệm Trực Tuyến (GitHub Pages):** [**https://tanthinhh.github.io/co-luu-chat-CI2003-ly-thuyet/**](https://tanthinhh.github.io/co-luu-chat-CI2003-ly-thuyet/)
+>
 > Bộ tài liệu ôn thi **Lý thuyết Cuối kỳ môn Cơ Lưu Chất (`CI2003`)** được biên soạn bám sát **100% Ma trận Chuẩn đầu ra (CĐR)** của Khoa Kỹ thuật Xây dựng – Trường ĐH Bách Khoa – ĐHQG-HCM, kết hợp slide bài giảng ôn tập và phân tích thực chiến từ đề thi công bố **CHK 251** & **CHK 252**.
 
 ---

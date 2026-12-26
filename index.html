@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ôn Tập Lý Thuyết Cơ Lưu Chất CI2003 – ĐH Bách Khoa TP.HCM</title>
+  <meta name="description" content="Hệ thống ôn tập Lý thuyết và Thi thử trắc nghiệm môn Cơ Lưu Chất (CI2003 - ĐH Bách Khoa TP.HCM) bám sát Ma trận CĐR Đề cuối kỳ, kèm giải chi tiết đề CHK 251 và CHK 252.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Mở danh mục chương">☰</button>
+      <a href="#readme" id="brand-home" class="brand">
+        <span class="brand-code">CI2003</span>
+        <span class="brand-title">Ôn Lý Thuyết Cơ Lưu Chất</span>
+        <span class="brand-sub">ĐH Bách Khoa TP.HCM • Ma trận Cuối kỳ</span>
+      </a>
+    </div>
+
+    <div class="mode-switch" role="tablist" aria-label="Chế độ học tập">
+      <button type="button" id="btn-mode-study" class="mode-btn active">Lý thuyết &amp; Ma trận</button>
+      <button type="button" id="btn-mode-quiz" class="mode-btn">Thi thử 50 câu</button>
+    </div>
+
+    <a href="https://github.com/tanthinhh/co-luu-chat-CI2003-ly-thuyet" target="_blank" rel="noopener" class="gh-link">Mã nguồn GitHub</a>
+  </header>
+
+  <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Danh mục chuyên đề">
+      <div class="nav-group">
+        <div class="nav-group-label">Tổng quan đề cuối kỳ</div>
+        <ul id="nav-overview" class="nav-list"></ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group-label">8 Chương Lý thuyết (10 câu = 2,0đ)</div>
+        <ul id="nav-chapters" class="nav-list"></ul>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group-label">Đề thi thật &amp; Ngân hàng câu hỏi</div>
+        <ul id="nav-exams" class="nav-list"></ul>
+      </div>
+
+      <div class="sidebar-cta">
+        <div class="sidebar-cta-title">Thi thử chuẩn Ma trận</div>
+        <div class="sidebar-cta-desc">Rút ngẫu nhiên 10 câu từ đúng 10 ô CĐR Mức 2 (0,20đ/câu = 2,00đ) và chấm điểm tức thì.</div>
+        <button type="button" id="btn-sidebar-quiz" class="btn-primary btn-full">Bắt đầu đề 10 câu (2,0đ)</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <!-- CHẾ ĐỘ 1: ĐỌC LÝ THUYẾT & MA TRẬN -->
+      <section id="view-study" class="reader-sheet">
+        <article id="doc-content" class="doc-card markdown-body">
+          <h1>Ôn Tập Lý Thuyết Cơ Lưu Chất (CI2003 – ĐH Bách Khoa TP.HCM)</h1>
+          <p>Đang khởi tạo tài liệu và công thức Toán...</p>
+        </article>
+        <nav id="doc-footer" class="doc-footer-nav" aria-label="Điều hướng chương"></nav>
+      </section>
+
+      <!-- CHẾ ĐỘ 2: THI THỬ TRẮC NGHIỆM TƯƠNG TÁC -->
+      <section id="view-quiz" class="quiz-container hidden">
+        <div class="quiz-header-card">
+          <div class="quiz-header-top">
+            <div>
+              <h1 class="quiz-title">Phòng Thi Thử Lý Thuyết Cơ Lưu Chất (CI2003)</h1>
+              <p class="quiz-subtitle">Chọn trực tiếp đáp án A, B, C, D để chấm điểm ngay (0,20 điểm/câu • Không trừ điểm khi sai). Các câu làm sai được tự động lưu lại.</p>
+            </div>
+            <div class="score-box" aria-live="polite">
+              <div id="score-points" class="score-points">0,00 / 2,00 đ</div>
+              <div id="score-meta" class="score-meta">Đúng 0/0 câu đã làm</div>
+            </div>
+          </div>
+
+          <div class="quiz-presets" role="group" aria-label="Chọn bộ đề luyện tập">
+            <button type="button" class="preset-btn active" data-preset="matrix10">Đề 10 câu chuẩn Ma trận (2,0đ)</button>
+            <button type="button" class="preset-btn" data-preset="251">Đề thật CHK 251 (10 câu)</button>
+            <button type="button" class="preset-btn" data-preset="252">Đề thật CHK 252 (10 câu)</button>
+            <button type="button" class="preset-btn" data-preset="pred">30 câu Dự đoán theo CĐR</button>
+            <button type="button" class="preset-btn" data-preset="all">Tất cả (50 câu)</button>
+            <button type="button" class="preset-btn" data-preset="wrong">Ôn câu sai (0)</button>
+          </div>
+        </div>
+
+        <div class="quiz-toolbar">
+          <select id="slot-filter" class="slot-select" aria-label="Lọc câu hỏi theo ô Chuẩn đầu ra">
+            <option value="all">Lọc theo ô Ma trận CĐR: Tất cả 10 ô (Chương 1 → Chương 8)</option>
+          </select>
+          <button type="button" id="btn-reset-quiz" class="btn-secondary">Làm lại / Đổi đề ngẫu nhiên</button>
+        </div>
+
+        <div id="quiz-list" class="quiz-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+  <script src="quiz-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
