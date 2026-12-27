@@ -4,7 +4,7 @@
 
 > [!NOTE]
 > - **Chuẩn đầu ra ma trận:** `LO.1.3` — Mã nội dung `C3.2.2` *(kết hợp `C3.2.1`)*
-> - **Trọng số Đề cuối kỳ:** **01 câu Lý thuyết (Mức 2) = 0,20 điểm** *(STT 4 trên ma trận — câu hỏi gần như 100% xoay quanh nhận diện trường vận tốc & Phương trình liên tục!)*
+> - **Trọng số Đề cuối kỳ:** **01 câu Lý thuyết (Mức 2) = 0,20 điểm** *(STT 4 trên ma trận — 2 đề gần nhất xoay quanh nhận diện trường vận tốc & Phương trình liên tục!)*
 > - **Đề thật đã ra:** **CHK 251 – Câu 3** *(nhận diện trường vận tốc Euler, 2D, ổn định, không nén được)*, **CHK 252 – Câu 2** *(phương trình liên tục cho lưu chất nén được chuyển động ổn định)*.
 
 ---
@@ -18,7 +18,7 @@
 | **Cách nhận diện nhanh trong đề** | Cho tọa độ theo thời gian: $x = f(x_0, t),\; y = g(y_0, t)$ | Cho trường vận tốc theo tọa độ: $\vec{u} = u_x(x,y,z,t)\vec{i} + u_y(x,y,z,t)\vec{j} + \dots$ |
 
 > [!TIP]
-> **Mẹo giải nhanh dạng đề CHK 251 – Câu 3:** Cứ thấy đề cho biểu thức vận tốc dạng $\vec{u} = 3(x^2 - y^2)\vec{i} - 6xy\vec{j}$ (chứa $x, y, z$) thì **chắc chắn 100% là mô tả theo phương pháp EULER**, bất kỳ đáp án nào ghi "phương pháp Lagrange" là loại ngay!
+> **Mẹo giải nhanh dạng đề CHK 251 – Câu 3:** Cứ thấy đề cho biểu thức vận tốc dạng $\vec{u} = 3(x^2 - y^2)\vec{i} - 6xy\vec{j}$ (chứa $x, y, z$) thì **đó là mô tả theo phương pháp EULER**, bất kỳ đáp án nào ghi "phương pháp Lagrange" là loại ngay!
 
 ### Gia tốc toàn phần (Đạo hàm chất điểm Euler)
 Trong phương pháp Euler, gia tốc của phần tử lưu chất gồm **gia tốc cục bộ** (do thay đổi theo thời gian tại một điểm) cộng với **gia tốc đối lưu** (do di chuyển sang điểm khác có vận tốc khác):
@@ -62,7 +62,7 @@ Chuyển động tổng quát của một phần tử lưu chất gồm: **(1) T
 
 ---
 
-## 3. Phương Trình Liên Tục (Bảo Toàn Khối Lượng) (`C3.2.2` — *Trọng tâm 100%*)
+## 3. Phương Trình Liên Tục (Bảo Toàn Khối Lượng) (`C3.2.2` — *trọng tâm*)
 
 Xuất phát từ định luật bảo toàn khối lượng $\frac{dm}{dt} = 0$, dạng vi phân tổng quát nhất của phương trình liên tục (cho lưu chất bất kỳ, nén được, không ổn định) là:
 
@@ -120,6 +120,26 @@ Một chuyển động với vận tốc được mô tả như sau: $\vec{u} = 
   4. Tính $\text{div}\,\vec{u} = \frac{\partial u_x}{\partial x} + \frac{\partial u_y}{\partial y} = \frac{\partial}{\partial x}[3(x^2-y^2)] + \frac{\partial}{\partial y}(-6xy) = 6x - 6x = 0 \Rightarrow$ thỏa mãn điều kiện lưu chất **không nén được** (nên A khẳng định nén được là sai).
   Vậy A, B, C đều sai $\Rightarrow$ chọn **D**!
 </details>
+
+---
+
+## 5. 📌 Công Thức Giải Bài Tập & Ghi Tờ A4 (Cheat Sheet Chương 3)
+
+1. **Tìm phương trình đường dòng tại thời điểm $t_0$ đi qua điểm $M(x_0, y_0)$:**
+   $$\frac{dx}{u_x(x, y, t_0)} = \frac{dy}{u_y(x, y, t_0)} \xrightarrow{\text{Tích phân 2 vế}} F(x, y) = C \quad (\text{thay } x_0, y_0 \text{ tìm } C)$$
+
+2. **Tính lưu lượng $Q$ và vận tốc trung bình $V$ từ biểu đồ phân bố vận tốc $u$:**
+   - **Trong ống tròn bán kính $r_0 = D/2$** *(vi phân diện tích vành khăn $dA = 2\pi r\,dr$)*:
+     $$Q = \int_0^{r_0} u(r) \cdot 2\pi r\,dr \qquad ; \qquad V = \frac{Q}{\pi r_0^2}$$
+     *(Ghi nhớ nhanh kết quả tích phân sẵn: nếu $u = u_{\max}\left(1 - \frac{r^2}{r_0^2}\right)$ thì $V = \frac{1}{2}u_{\max}$; nếu $u = u_{\max}\left(1 - \frac{r}{r_0}\right)^{1/n}$ thì $V = \frac{2n^2}{(n+1)(2n+1)}u_{\max}$, ví dụ $n = 7 \implies V = \frac{49}{60}u_{\max} \approx 0,817\,u_{\max}$!).*
+   - **Trong khe phẳng / kênh rộng $b$, chiều sâu $h$** ($dA = b\,dy$):
+     $$Q = b \int_0^h u(y)\,dy \qquad ; \qquad V = \frac{Q}{b h}$$
+
+3. **Tính Gia tốc, Vận tốc góc quay & Khôi phục thành phần vận tốc còn thiếu:**
+   - Gia tốc phẳng: $a_x = \dfrac{\partial u}{\partial t} + u\dfrac{\partial u}{\partial x} + v\dfrac{\partial u}{\partial y}$ ; $\quad a_y = \dfrac{\partial v}{\partial t} + u\dfrac{\partial v}{\partial x} + v\dfrac{\partial v}{\partial y}$ ; $\quad a = \sqrt{a_x^2 + a_y^2}$.
+   - Vận tốc góc quay quanh trục $Oz$: $\omega_z = \dfrac{1}{2}\left(\dfrac{\partial v}{\partial x} - \dfrac{\partial u}{\partial y}\right)$.
+   - Biết $u(x,y)$ của dòng phẳng không nén được, tìm $v(x,y)$:
+     $$\frac{\partial v}{\partial y} = -\frac{\partial u}{\partial x} \implies v(x, y) = -\int \frac{\partial u}{\partial x}\,dy + f(x)$$
 
 ---
 [← Chương 2: Tĩnh học lưu chất](02-tinh-hoc-luu-chat.md) | [🏠 Về Trang chủ Ma trận](../README.md) | [Chương 4: Động lực học (Bernoulli & Động lượng) →](04-dong-luc-hoc-bernoulli-dong-luong.md)

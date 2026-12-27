@@ -25,8 +25,9 @@
     </div>
 
     <div class="mode-switch" role="tablist" aria-label="Chế độ học tập">
-      <button type="button" id="btn-mode-study" class="mode-btn active">Lý thuyết &amp; Ma trận</button>
-      <button type="button" id="btn-mode-quiz" class="mode-btn">Thi thử 50 câu</button>
+      <button type="button" id="btn-mode-study" class="mode-btn active">Lý thuyết</button>
+      <button type="button" id="btn-mode-quiz" class="mode-btn">Thi thử</button>
+      <a href="cheatsheet.html" class="mode-btn mode-link">Cheatsheet</a>
     </div>
 
     <a href="https://github.com/tanthinhh/co-luu-chat-CI2003-ly-thuyet" target="_blank" rel="noopener" class="gh-link">Mã nguồn GitHub</a>
@@ -42,7 +43,7 @@
       </div>
 
       <div class="nav-group">
-        <div class="nav-group-label">8 Chương Lý thuyết (10 câu = 2,0đ)</div>
+        <div class="nav-group-label">8 Chương Lý thuyết &amp; Công thức Toán</div>
         <ul id="nav-chapters" class="nav-list"></ul>
       </div>
 
@@ -50,6 +51,8 @@
         <div class="nav-group-label">Đề thi thật &amp; Ngân hàng câu hỏi</div>
         <ul id="nav-exams" class="nav-list"></ul>
       </div>
+
+      <a href="cheatsheet.html" class="btn-primary btn-full sidebar-cheat">Cheatsheet 1 tờ A4 (2 mặt)</a>
 
       <div class="sidebar-cta">
         <div class="sidebar-cta-title">Thi thử chuẩn Ma trận</div>
@@ -74,7 +77,7 @@
           <div class="quiz-header-top">
             <div>
               <h1 class="quiz-title">Phòng Thi Thử Lý Thuyết Cơ Lưu Chất (CI2003)</h1>
-              <p class="quiz-subtitle">Chọn trực tiếp đáp án A, B, C, D để chấm điểm ngay (0,20 điểm/câu • Không trừ điểm khi sai). Các câu làm sai được tự động lưu lại.</p>
+              <p class="quiz-subtitle">Bấm A, B, C, D để chấm ngay, hoặc bật "Thi thật" để nộp bài rồi mới chấm (0,20 điểm/câu • Không trừ điểm khi sai). Các câu làm sai được tự động lưu lại.</p>
             </div>
             <div class="score-box" aria-live="polite">
               <div id="score-points" class="score-points">0,00 / 2,00 đ</div>
@@ -96,6 +99,7 @@
           <select id="slot-filter" class="slot-select" aria-label="Lọc câu hỏi theo ô Chuẩn đầu ra">
             <option value="all">Lọc theo ô Ma trận CĐR: Tất cả 10 ô (Chương 1 → Chương 8)</option>
           </select>
+          <label class="exam-toggle"><input type="checkbox" id="exam-mode"> Thi thật: nộp bài mới chấm</label>
           <button type="button" id="btn-reset-quiz" class="btn-secondary">Làm lại / Đổi đề ngẫu nhiên</button>
         </div>
 

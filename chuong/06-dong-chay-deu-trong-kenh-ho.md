@@ -5,7 +5,7 @@
 > [!NOTE]
 > - **Chuẩn đầu ra ma trận:** `LO.2.1` — Mã nội dung `C6.2`
 > - **Trọng số Đề cuối kỳ:** **01 câu Lý thuyết (Mức 2) = 0,20 điểm** *(STT 13 trên ma trận; kèm 01 câu Bài tập 1,0đ ở STT 14)*
-> - **Trọng tâm số 1:** Gần như **100% các đề cuối kỳ** đều hỏi phần **Mặt cắt lợi nhất về mặt thủy lực**!
+> - **Trọng tâm số 1:** Cả 2 đề CHK 251 và 252 đều hỏi phần **Mặt cắt lợi nhất về mặt thủy lực**!
 > - **Đề thật đã ra:** **CHK 251 – Câu 8** *(quan hệ $R = h/2$ của kênh hình thang lợi nhất)*, **CHK 252 – Câu 10** *(định nghĩa mặt cắt lợi nhất về thủy lực)*.
 
 ---
@@ -48,7 +48,7 @@ Khác với dòng chảy có áp trong ống kín, dòng chảy trong **kênh h�
 
 ---
 
-## 3. Mặt Cắt Có Lợi Nhất Về Mặt Thủy Lực *(Trọng Tâm 100% Đề Thi!)*
+## 3. Mặt Cắt Có Lợi Nhất Về Mặt Thủy Lực *(cả 2 đề đều hỏi)*
 
 Xuất phát từ $Q = \dfrac{1}{n} A R^{2/3} \sqrt{i} = \dfrac{1}{n} \dfrac{A^{5/3}}{P^{2/3}} \sqrt{i}$ (với $n, i$ đã cho):
 
@@ -110,6 +110,36 @@ Trong các kênh dẫn lăng trụ, kênh có mặt cắt lợi nhất về th�
 - **Đáp án đúng: D ($R = \dfrac{h}{2}$).**
 - **Giải thích:** Thay $\beta_{\ln} = \frac{b}{h} = 2(\sqrt{1+m^2}-m)$ vào $R = \frac{(\beta + m)h}{\beta + 2\sqrt{1+m^2}} = \frac{(2\sqrt{1+m^2}-m)h}{4\sqrt{1+m^2}-2m} = \frac{h}{2}$.
 </details>
+
+---
+
+## 5. 📌 Công Thức Giải Bài Tập & Ghi Tờ A4 (Cheat Sheet Chương 6 — `1,0 điểm`)
+
+> [!IMPORTANT]
+> Chương 6 luôn có **01 câu Bài tập 1,0 điểm (`C6.3` – STT 14)**. Dưới đây là 4 dạng bài tập toán phủ kín toàn bộ đề thi:
+
+1. **Dạng 6.1 — Kênh hình thang cân cho $b, h, m$ (hoặc cho $b, B, h$ như CHK 251 – Câu 19):**
+   - Nếu đề cho đáy nhỏ $b$, mặt thoáng $B$, chiều sâu $h$: hệ số mái dốc $m = \dfrac{B - b}{2h}$.
+   - Diện tích ướt: $A = (b + mh)h = \dfrac{b + B}{2}h$.
+   - Chu vi ướt: $P = b + 2h\sqrt{1 + m^2} = b + 2\sqrt{h^2 + \left(\dfrac{B - b}{2}\right)^2}$ ; $\quad$ Bán kính thủy lực: $R = \dfrac{A}{P}$.
+   - Lưu lượng Manning: $Q = \dfrac{1}{n} A R^{2/3} \sqrt{i}$.
+   - **Nếu biết $Q$, hỏi độ giảm cao độ mặt thoáng / đáy kênh trên chiều dài $L$** *(CHK 251 – Câu 19, $L = 1\text{ km} = 1000\text{ m}$)*:
+     $$i = \left(\frac{n Q}{A R^{2/3}}\right)^2 \qquad \Longrightarrow \qquad \Delta z = i \cdot L$$
+
+2. **Dạng 6.2 — Kênh mặt cắt ghép (Đáy nửa tròn bán kính $r$ + Hai vách đứng cao $h_1$ như CHK 251 – Câu 18):**
+   - *(Cẩn thận nhìn mũi tên bán kính $r$ từ tâm ra cung tròn: bề rộng kênh là $B = 2r$!)*
+   - Diện tích ướt: $A = \dfrac{1}{2}\pi r^2 + (2r) \cdot h_1$.
+   - Chu vi ướt *(chỉ tính thành rắn tiếp xúc nước, KHÔNG cộng mặt thoáng và đường chia giả ở giữa!)*: $P = \pi r + 2 h_1 \implies R = \dfrac{A}{P} \implies Q = \dfrac{1}{n} A R^{2/3}\sqrt{i}$.
+
+3. **Dạng 6.3 — Tìm độ sâu dòng đều $h_0$ khi biết $Q, b, m, n, i$ (Bấm `SHIFT SOLVE` không cần lập bảng thử dần!):**
+   Nhập thẳng ẩn $X = h_0$ vào CASIO:
+   $$\frac{\left[(b + m X) X\right]^{5/3}}{\left(b + 2 X \sqrt{1 + m^2}\right)^{2/3}} - \frac{n Q}{\sqrt{i}} = 0 \xrightarrow{\text{SHIFT SOLVE (X = 1)}} h_0$$
+
+4. **Dạng 6.4 — Thiết kế kênh hình thang lợi nhất thủy lực khi cho trước $A$ và $m$** *(CHK 252 – Câu 14)*:
+   - Tính tỉ số lợi nhất: $\beta_{\ln} = \dfrac{b}{h} = 2\left(\sqrt{1 + m^2} - m\right)$ *(kênh chữ nhật $m = 0 \implies \beta_{\ln} = 2$)*.
+   - Tính độ sâu & bề rộng đáy để đạt $Q_{\max}$:
+     $$h_{\ln} = \sqrt{\frac{A}{\beta_{\ln} + m}} \qquad ; \qquad b_{\ln} = \beta_{\ln} \cdot h_{\ln} \qquad ; \qquad R_{\ln} = \frac{h_{\ln}}{2}$$
+     *(Mẫu CHK 252 – Câu 14: $m = 1,5,\; A = 25\text{ m}^2 \implies \beta_{\ln} = 0,60555 \implies h_{\ln} = \sqrt{\frac{25}{0,60555 + 1,5}} = 3,446\text{ m} \implies b_{\ln} = \mathbf{2,09\text{ m}}$).*
 
 ---
 [← Chương 5: Đường ống có áp](05-duong-ong-ton-that-va-thuy-luc.md) | [🏠 Về Trang chủ Ma trận](../README.md) | [Chương 7: Chuyển động phẳng có thế →](07-chuyen-dong-phang-co-the.md)

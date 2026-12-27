@@ -123,4 +123,32 @@ Chọn câu đúng nhất trong các câu sau đây:
 </details>
 
 ---
+
+## 7. 📌 Công Thức Giải Bài Tập & Ghi Tờ A4 (Cheat Sheet Chương 1)
+
+> [!TIP]
+> Phần chép gọn vào góc đầu tờ A4 (dùng xuyên suốt cả 8 chương):
+
+1. **Hằng số & Đổi đơn vị nhanh:**
+   - Nước: $\rho_{H_2O} = 1000\text{ kg/m}^3$, $\gamma_{H_2O} = 9810\text{ N/m}^3$; Thủy ngân: $\delta_{Hg} = 13,6 \implies \gamma_{Hg} = 133\,416\text{ N/m}^3$; Không khí: $\rho_{kk} \approx 1,2\text{–}1,228\text{ kg/m}^3$.
+   - Chất lỏng bất kỳ tỉ trọng $\delta$: $\rho = 1000\,\delta$ ; $\quad \gamma = 9810\,\delta$.
+   - Độ nhớt: $1\text{ Poise (P)} = 0,1\text{ Pa}\cdot\text{s}$ ; $\quad 1\text{ Stokes (St)} = 10^{-4}\text{ m}^2\text{/s}$ ; $\quad \mu = \rho \cdot \nu$.
+   - Vận tốc: $V\text{ (m/s)} = \dfrac{V\text{ (km/h)}}{3,6}$ ; $\quad$ Lưu lượng: $Q\text{ (m}^3\text{/s)} = Q\text{ (l/s)} \times 10^{-3}$.
+
+2. **Bài toán Khe hẹp Ma sát nhớt Newton** *(khi khe rất mỏng $e \ll R$, coi vận tốc biến thiên bậc nhất $\frac{du}{dy} = \frac{U}{e}$)*:
+   - **Tấm phẳng diện tích $A$ kéo trượt vận tốc $U$ cách thành cố định khe $e$:**
+     $$\tau = \mu \frac{U}{e} \qquad \Longrightarrow \qquad F_{ms} = \mu \frac{U}{e} A$$
+     *(Nếu tấm kéo ở giữa 2 khe dầu $e_1, e_2$ hai mặt trên – dưới thì cộng lực ma sát cả 2 mặt: $F = \mu U A\left(\frac{1}{e_1} + \frac{1}{e_2}\right)$!).*
+   - **Trục trụ bán kính $R$, dài $L$ quay tốc độ góc $\omega = \frac{2\pi N}{60}$ (rad/s) trong ổ trượt khe hẹp $e$:**
+     *(Vận tốc dài mặt trụ $U = \omega R$, diện tích mặt xung quanh $A = 2\pi R L$, cánh tay đòn $R$)*
+     $$F_{ms} = \mu \frac{\omega R}{e} (2\pi R L) \qquad \Longrightarrow \qquad M_{ms} = F_{ms} \cdot R = \frac{2\pi \mu \omega R^3 L}{e} \quad ; \quad P = M_{ms} \cdot \omega$$
+
+3. **Bài toán Nén chất lỏng, Khí lý tưởng & Mao dẫn:**
+   - **Ép chất lỏng trong bình kín** (suất đàn hồi $K$, hệ số nén $\beta_p = 1/K$):
+     $$\Delta p = -K \frac{\Delta V}{V_0} = K \frac{\Delta \rho}{\rho_0}$$
+   - **Khí lý tưởng:** $p_{tđ} = \rho R T$ *(bắt buộc đổi $p_{tđ} = p_a + p_d$ ra $\text{Pa}$, $T = t(^\circ\text{C}) + 273,15\text{ (K)}$; với không khí $R = 287\text{ J/(kg}\cdot\text{K)}$)*.
+   - **Độ dâng / hạ mao dẫn trong ống tròn đường kính $d$:**
+     $$h = \frac{4 \sigma \cos\theta}{\gamma d} \qquad \text{(khe song song bề rộng } b\text{: } h = \frac{2\sigma\cos\theta}{\gamma b}\text{)}$$
+
+---
 [🏠 Về Trang chủ Ma trận](../README.md) | [Chương 2: Tĩnh học lưu chất →](02-tinh-hoc-luu-chat.md)

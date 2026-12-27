@@ -39,7 +39,7 @@ $$\vec{\omega} = \frac{1}{2}\,\text{rot}\,\vec{u} = \vec{0} \quad \Longleftright
 | **1. Dòng thẳng đều ngang** vận tốc $U_0$ theo $+Ox$ | $\varphi = U_0 x = U_0 r\cos\theta$ | $\psi = U_0 y = U_0 r\sin\theta$ | • **Đường dòng:** các đường thẳng nằm ngang song song $Ox$.<br>• **Đường thế:** các đường thẳng đứng song song $Oy$. |
 | **2. Nguồn điểm ($q > 0$) / Giếng hút ($q < 0$)** tại gốc $O$ *(cường độ $q$ $\text{m}^2\text{/s}$)* | $\varphi = \dfrac{q}{2\pi}\ln r$<br>$= \dfrac{q}{4\pi}\ln(x^2+y^2)$<br>*($u_r = \frac{q}{2\pi r},\; u_\theta = 0$)* | $\psi = \dfrac{q}{2\pi}\theta$<br>$= \dfrac{q}{2\pi}\arctan\dfrac{y}{x}$ | • **Đường dòng:** các **đường thẳng (tia) hướng tâm đi qua gốc $O$**.<br>• **Đường thế:** các **đường tròn đồng tâm $O$**. |
 | **3. Xoáy tự do** lưu số $\Gamma$ tại gốc $O$ *(quy ước slide HCMUT: $\Gamma > 0$ ngược chiều KĐH, $u_\theta = \frac{\Gamma}{2\pi r},\; u_r = 0$)* | $\varphi = \dfrac{\Gamma}{2\pi}\theta$<br>$= \dfrac{\Gamma}{2\pi}\arctan\dfrac{y}{x}$ | $\psi = -\dfrac{\Gamma}{2\pi}\ln r$<br>$= -\dfrac{\Gamma}{4\pi}\ln(x^2+y^2)$ | *Ngược vai trò với Nguồn điểm:*<br>• **Đường dòng:** các **đường tròn đồng tâm $O$**.<br>• **Đường thế:** các **đường thẳng đi qua gốc $O$**. |
-| **4. Lưỡng cực (Doublet)** moment $m_0$ dọc trục $Ox$ *(cặp nguồn + hút sát nhau)* | $\varphi = \dfrac{m_0}{2\pi}\dfrac{x}{x^2+y^2}$<br>$= \dfrac{m_0\cos\theta}{2\pi r}$ | $\psi = -\dfrac{m_0}{2\pi}\dfrac{y}{x^2+y^2}$<br>$= -\dfrac{m_0\sin\theta}{2\pi r}$ | • **Đường dòng ($\psi = C \ne 0$):** các **đường tròn đi qua $O$, tiếp xúc trục hoành $Ox$, có tâm nằm trên TRỤC TUNG $Oy$**! *(Riêng $\psi = 0 \Leftrightarrow y = 0$ là **trục hoành $Ox$**!)*<br>• **Đường thế ($\varphi = C \ne 0$):** các đường tròn đi qua $O$, có tâm nằm trên **trục hoành $Ox$**. |
+| **4. Lưỡng cực (Doublet)** moment $m_0$ dọc trục $Ox$ *(cặp nguồn + hút sát nhau)* | $\varphi = \dfrac{m_0}{2\pi}\dfrac{x}{x^2+y^2}$<br>$= \dfrac{m_0\cos\theta}{2\pi r}$ | $\psi = -\dfrac{m_0}{2\pi}\dfrac{y}{x^2+y^2}$<br>$= -\dfrac{m_0\sin\theta}{2\pi r}$ | • **Đường dòng ($\psi = C \ne 0$):** các **đường tròn đi qua $O$, tiếp xúc trục hoành $Ox$, có tâm nằm trên TRỤC TUNG $Oy$**! (Riêng $\psi = 0 \Leftrightarrow y = 0$ là **trục hoành $Ox$**!)<br>• **Đường thế ($\varphi = C \ne 0$):** các đường tròn đi qua $O$, có tâm nằm trên **trục hoành $Ox$**. |
 
 > [!WARNING]
 > **Bẫy cực độc của Lưỡng cực trong Đề CHK 252 – Câu 5:**
@@ -115,6 +115,34 @@ Xét một thế lưu là tổng của dòng đều có vận tốc $U > 0$ theo
 - **Đáp án đúng: D.**
 - **Giải thích:** Điểm dừng nằm trên tia $-Ox$ tại $x_s = -\frac{q}{2\pi U}$ (cách nguồn một khoảng $r_s = \frac{q}{2\pi U}$). Khi giữ $q$ không đổi và giảm $U$ thì $r_s$ tăng lên, nghĩa là điểm dừng $x_s$ dịch chuyển ra xa nguồn về phía thượng lưu.
 </details>
+
+---
+
+## 5. 📌 Công Thức Giải Bài Tập & Ghi Tờ A4 (Cheat Sheet Chương 7 — `1,0 điểm`)
+
+> [!IMPORTANT]
+> Chương 7 luôn có **01 câu Bài tập 1,0 điểm (`C7.3` – STT 16)**. Ghi gọn 3 công thức tính toán dưới đây vào tờ A4 để bấm máy không bao giờ sai dấu:
+
+1. **Dạng 7.1 — Tính Lưu lượng đơn vị $q$ ($\text{m}^3\text{/s/m}$) từ $\varphi$ hoặc $\psi$** *(CHK 251 – Câu 20)*:
+   - Nếu biết hàm dòng $\psi$ tại 2 biên vách / 2 điểm $A, B$: **$q = \lvert \psi_B - \psi_A \rvert$**.
+   - Nếu cho hàm thế $\varphi(r, \theta)$ chảy qua góc mở $\alpha$ (rad): tính $u_r = \dfrac{\partial \varphi}{\partial r}$, lưu lượng qua cung tròn bán kính $r$ là:
+     $$q = \int_{\theta_1}^{\theta_2} \lvert u_r \rvert \cdot r\,d\theta$$
+     *(Mẫu CHK 251 – Câu 20: khe nêm góc $\alpha = \frac{\pi}{6}$, $\varphi(r) = -2\ln r \implies u_r = -\frac{2}{r} \implies q = \int_0^{\pi/6} \frac{2}{r} \cdot r\,d\theta = 2 \cdot \frac{\pi}{6} = \mathbf{\frac{\pi}{3}\text{ m}^3\text{/s/m}}$).*
+
+2. **Dạng 7.2 — Cộng Vận Tốc Chồng Chập Tại Điểm $M(x, y)$ Bất Kỳ (Dùng Descartes khỏi lo nhầm góc!)** *(CHK 252 – Câu 17)*:
+   Với tâm nguồn / giếng / xoáy đặt tại $(x_0, y_0)$, đặt $\Delta x = x - x_0,\; \Delta y = y - y_0,\; r^2 = \Delta x^2 + \Delta y^2$:
+   - **Dòng đều** vận tốc $U_0$ theo trục $+Ox$: $\quad u_x = U_0$ ; $\quad u_y = 0$ *(nếu nghiêng góc $\alpha$: $u_x = U_0\cos\alpha,\; u_y = U_0\sin\alpha$)*.
+   - **Nguồn điểm ($q > 0$) / Giếng hút ($q < 0$):** $\quad u_x = \dfrac{q}{2\pi}\dfrac{\Delta x}{r^2}$ ; $\quad u_y = \dfrac{q}{2\pi}\dfrac{\Delta y}{r^2}$.
+   - **Xoáy tự do $\Gamma$** *(quy ước ĐHBK: xoáy dương $\Gamma > 0$ quay ngược chiều kim đồng hồ)*:
+     $$u_x = -\frac{\Gamma}{2\pi}\frac{\Delta y}{r^2} \qquad ; \qquad u_y = +\frac{\Gamma}{2\pi}\frac{\Delta x}{r^2}$$
+   - **Lưỡng cực $m_0$** dọc $+Ox$: $\quad u_x = -\dfrac{m_0}{2\pi}\dfrac{\Delta x^2 - \Delta y^2}{r^4}$ ; $\quad u_y = -\dfrac{m_0}{2\pi}\dfrac{2\Delta x \Delta y}{r^4}$.
+   - Cộng đại số $U_x = \sum u_x,\; U_y = \sum u_y \implies$ độ lớn vận tốc **$V_M = \sqrt{U_x^2 + U_y^2}$**.
+   - *(Mẫu CHK 252 – Câu 17: dòng đều $U_0 = 1\text{ m/s}$ + xoáy dương $\Gamma = 6\pi$ tại $(0,0)$, xét điểm $M(0, 2) \implies \Delta x = 0,\; \Delta y = 2,\; r^2 = 4 \implies U_x = 1 - \frac{6\pi}{2\pi}\cdot\frac{2}{4} = -0,5\text{ m/s},\; U_y = 0 \implies V_M = \mathbf{0,50\text{ m/s}}$).*
+
+3. **Dạng 7.3 — Tìm Áp suất trong Thế lưu & Lực trên Trụ tròn:**
+   - Vì thế lưu ổn định không xoáy nên **Bernoulli áp dụng giữa 2 điểm bất kỳ toàn miền** (bỏ qua trọng lực khí/mặt ngang):
+     $$p_M + \frac{1}{2}\rho V_M^2 = p_\infty + \frac{1}{2}\rho U_0^2 \implies p_M - p_\infty = \frac{1}{2}\rho\left(U_0^2 - V_M^2\right)$$
+   - Trên mặt trụ tròn bán kính $r_0$ có xoáy $\Gamma$: $V_s = \left\lvert -2U_0\sin\theta + \dfrac{\Gamma}{2\pi r_0} \right\rvert$ ; lực cản $F_x = 0$, lực nâng Kutta – Joukowski $\lvert F_y \rvert = \rho U_0 \lvert\Gamma\rvert L$.
 
 ---
 [← Chương 6: Dòng đều trong kênh hở](06-dong-chay-deu-trong-kenh-ho.md) | [🏠 Về Trang chủ Ma trận](../README.md) | [Chương 8: Lớp biên, Lực cản & Lực nâng →](08-lop-bien-luc-can-va-luc-nang.md)

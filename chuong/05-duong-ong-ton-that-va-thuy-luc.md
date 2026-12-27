@@ -132,7 +132,10 @@ Chọn phát biểu đúng về dòng chảy trong ống tròn thẳng, đều:
 </details>
 
 ### Câu 3 (Trích Đề CHK 252 – Mã 504, Câu 6 – 0,2đ)
-Một hệ thống 3 bồn chứa có cao độ mặt thoáng theo hình vẽ là: **Bồn 2 cao nhất**, **Bồn 1 ở giữa**, **Bồn 3 thấp nhất** ($z_2 > z_1 > z_3$), nối chung tại nút $J$ có gắn ống thông khí trời quan sát mực nước $E_J$, bỏ qua tổn thất cục bộ. Hãy chọn câu đúng nhất:
+Một hệ thống 3 bồn chứa như hình vẽ có các tổn thất cục bộ nhỏ không đáng kể. Tại $J$ gắn một ống thông với khí trời để quan sát mực nước $E_J$. Hãy chọn câu đúng nhất:
+
+![Hình câu 6 đề CHK 252](../assets/de/252-6.png)
+
 - **A.** Nước có thể chảy từ bồn 3 vào $J$.
 - **B.** Nước luôn chảy từ $J$ vào bồn 2 và 3.
 - **C.** Nước luôn chảy từ $J$ vào bồn 2.
@@ -146,7 +149,10 @@ Một hệ thống 3 bồn chứa có cao độ mặt thoáng theo hình vẽ l�
 </details>
 
 ### Câu 4 (Trích Đề CHK 252 – Mã 504, Câu 7 – 0,2đ)
-Xét dòng chảy ổn định của lưu chất không nén được trong ống nằm ngang dưới tác dụng của trọng lực. Giả sử đường năng nằm ngang và đường cột nước đo áp biến thiên sao cho tại $B$ đường đo áp nhô cao sát đường năng nhất, còn tại $A$ và $C$ đường đo áp nằm thấp hơn tại $B$. Gọi $V$ là vận tốc trung bình, chọn phát biểu đúng:
+Xét dòng chảy ổn định của lưu chất không nén được trong ống nằm ngang dưới tác dụng của trọng lực. Giả sử đường năng nằm ngang như trong hình vẽ và $V$ là vận tốc trung bình. Hãy chọn phát biểu đúng:
+
+![Hình câu 7 đề CHK 252](../assets/de/252-7.png)
+
 - **A.** $V_B < V_C$ &emsp; **B.** $V_B > V_C$ &emsp; **C.** $V_A = V_B$ &emsp; **D.** $V_A < V_B$
 
 <details>
@@ -155,6 +161,42 @@ Xét dòng chảy ổn định của lưu chất không nén được trong ốn
 - **Đáp án đúng: A.**
 - **Giải thích:** Khoảng cách thẳng đứng từ Đường năng xuống Đường cột nước đo áp bằng cột áp vận tốc $\frac{\alpha V^2}{2g}$. Tại $B$, đường đo áp nằm gần đường năng hơn tại $C$ (và $A$) nên $\frac{V_B^2}{2g} < \frac{V_C^2}{2g} \implies V_B < V_C$ (và $V_B < V_A$).
 </details>
+
+---
+
+## 4. 📌 Công Thức Giải Bài Tập & Ghi Tờ A4 (Cheat Sheet Chương 5 — `2,0 điểm`)
+
+> [!IMPORTANT]
+> Chương 5 luôn có **02 câu Bài tập 1,0 điểm = 2,0 điểm**: **01 câu Ống ngắn (`C5.3.1` – STT 11)** và **01 câu Ống dài / Mạng ống (`C5.3.2` – STT 12)**.
+
+### Cụm 1: Quy đổi cơ bản & Chế độ chảy
+- $A = \dfrac{\pi d^2}{4} \implies V = \dfrac{4Q}{\pi d^2}$ ; $\quad Re = \dfrac{V d}{\nu}$ *(chảy tầng $Re < 2320 \implies \lambda = \dfrac{64}{Re}$; chảy rối thành trơn $4000 < Re < 10^5 \implies \lambda = \dfrac{0,3164}{Re^{0,25}}$)*.
+- **Tổn thất theo $V$ (dùng cho Ống ngắn):** $h_f = \left(\lambda \dfrac{L}{d} + \sum \xi_c\right)\dfrac{V^2}{2g}$.
+- **Tổn thất theo $Q^2$ (dùng cho Ống dài):** $h_d = S \cdot Q^2$ với:
+  - Cho $\lambda$ (Darcy): $S = \dfrac{8 \lambda L}{\pi^2 g d^5} \approx 0,082627 \dfrac{\lambda L}{d^5}$.
+  - Cho nhám $n$ (Manning, $R = \frac{d}{4}$): $K = \dfrac{1}{n}\dfrac{\pi d^2}{4}\left(\dfrac{d}{4}\right)^{2/3} \approx \dfrac{0,3117}{n} d^{8/3} \implies S = \dfrac{L}{K^2} \Longleftrightarrow Q = K\sqrt{\dfrac{h_d}{L}}$.
+
+### Cụm 2 (`C5.3.1` – 1,0đ): Ba Dạng Bài Tập Ống Ngắn
+1. **Ống đơn nghiêng tìm chiều chảy & $Q$** *(CHK 251 – Câu 16)*:
+   - Tính cột nước đo áp hai đầu ($\gamma = \rho_{\text{lỏng}} g$!): $E_A^* = z_A + \dfrac{p_A}{\gamma}$ và $E_B^* = z_B + \dfrac{p_B}{\gamma}$. Bên nào **lớn hơn** thì chảy từ bên đó sang bên kia!
+   - Giải $\lvert E_A^* - E_B^* \rvert = \left(\lambda \dfrac{L}{d} + \sum \xi_c\right)\dfrac{V^2}{2g} \implies V \implies Q = \dfrac{\pi d^2}{4} V$.
+2. **Ống Xi-phông & Điều kiện không sủi bọt tại đỉnh cao nhất $K$ ($p_{K,\min} = p_{bh}$)** *(CHK 251 – Câu 17)*:
+   - Chọn mặt chuẩn $(0-0)$ rõ ràng theo gốc mũi tên hình vẽ (mặt bể $z_0$, đỉnh ống $z_K$, cửa ra tự do $z_2$).
+   - PTNL từ mặt bể $(0) \to$ đỉnh $(K)$ (nhánh lên dài $L_1$, **nhớ số `1` động năng!**):
+     $$\frac{p_a - p_{bh}}{\gamma} - (z_K - z_0) = \frac{V^2}{2g}\left(\mathbf{1} + \lambda\frac{L_1}{d} + \sum \xi_{0\to K}\right) \implies \text{Tìm được } \left(\frac{V^2}{2g}\right)_{\max}$$
+   - PTNL từ mặt bể $(0) \to$ cửa ra khí trời $(2)$ (tổng chiều dài $L_{\text{tổng}}$):
+     $$z_0 - z_2 = \left(\frac{V^2}{2g}\right)_{\max}\left(\mathbf{1} + \lambda\frac{L_{\text{tổng}}}{d} + \sum \xi_{\text{tổng}}\right)$$
+3. **Ống ngắn có Máy bơm & Van cục bộ $\xi$** *(CHK 252 – Câu 18)*:
+   - Trên ống ngang cùng đường kính ($z_1 = z_2,\; V_1 = V_2$): $\dfrac{p_2 - p_1}{\gamma} = H_B - \left(\lambda\dfrac{L_{12}}{d} + \sum \xi\right)\dfrac{V^2}{2g}$.
+
+### Cụm 3 (`C5.3.2` – 1,0đ): Ba Dạng Bài Tập Ống Dài & 3 Bể Chứa
+1. **Mắc nối tiếp:** $Q_1 = Q_2 = Q$ và $H = (S_1 + S_2 + \dots) Q^2 \implies Q = \sqrt{\dfrac{H}{\sum S_i}}$.
+2. **Mắc song song:** $Q = Q_1 + Q_2$ và $H_{AB} = h_{d1} = h_{d2} \implies \dfrac{Q_1}{Q_2} = \sqrt{\dfrac{S_2}{S_1}} = \sqrt{\dfrac{\lambda_2 L_2}{\lambda_1 L_1}}\left(\dfrac{d_1}{d_2}\right)^{2,5} = \dfrac{K_1}{K_2}\sqrt{\dfrac{L_2}{L_1}}$.
+3. **Hệ thống 3 bể chứa ($z_A \ge z_B \ge z_C$) giao tại nút $J$:**
+   - *Nếu 2 bể hạ lưu cùng cao độ ($z_B = z_C$, như CHK 252 – Câu 11):* Chính là ống 1 nối tiếp với cụm (2 // 3) $\implies Q_C = Q_B\sqrt{\frac{S_2}{S_3}}$, $Q_A = Q_B + Q_C$, thế vào $z_A - z_B = S_1 Q_A^2 + S_2 Q_B^2$ tìm ngay $Q_B$.
+   - *Nếu $z_A > z_B > z_C$ tổng quát:* Thử đặt $X = E_J = z_B$: so sánh $Q'_A = \sqrt{\frac{z_A - z_B}{S_1}}$ với $Q'_C = \sqrt{\frac{z_B - z_C}{S_3}}$:
+     - $Q'_A > Q'_C \implies E_J > z_B$ (chảy vào $B$): bấm `SHIFT SOLVE` phương trình $\sqrt{\frac{z_A - X}{S_1}} - \sqrt{\frac{X - z_B}{S_2}} - \sqrt{\frac{X - z_C}{S_3}} = 0$.
+     - $Q'_A < Q'_C \implies E_J < z_B$ (chảy ra từ $B$): bấm `SHIFT SOLVE` phương trình $\sqrt{\frac{z_A - X}{S_1}} + \sqrt{\frac{z_B - X}{S_2}} - \sqrt{\frac{X - z_C}{S_3}} = 0$.
 
 ---
 [← Chương 4: Bernoulli & Động lượng](04-dong-luc-hoc-bernoulli-dong-luong.md) | [🏠 Về Trang chủ Ma trận](../README.md) | [Chương 6: Dòng đều trong kênh hở →](06-dong-chay-deu-trong-kenh-ho.md)

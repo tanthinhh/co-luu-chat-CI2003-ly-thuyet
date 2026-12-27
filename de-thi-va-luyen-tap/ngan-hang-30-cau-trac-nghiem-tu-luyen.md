@@ -27,13 +27,13 @@ Khi nhiệt độ tăng lên (ở áp suất thông thường), độ nhớt đ�
 Đối với lưu chất ở trạng thái đứng yên (tĩnh tuyệt đối), nhận định nào sau đây đúng?
 - **A.** Ứng suất tiếp bằng không, chỉ tồn tại ứng suất pháp hướng ra ngoài mặt tiếp xúc (ứng suất kéo).
 - **B.** Tồn tại cả ứng suất tiếp và ứng suất pháp tùy thuộc vào độ nhớt $\mu$ của lưu chất.
-- **C.** Ứng suất tiếp bằng không, chỉ tồn tại ứng suất pháp hướng vào trong mặt tiếp xúc (áp suất nén).
-- **D.** Áp suất thủy tĩnh tại một điểm phụ thuộc vào góc nghiêng của diện tích vi phân đặt tại điểm đó.
+- **C.** Áp suất thủy tĩnh tại một điểm phụ thuộc vào góc nghiêng của diện tích vi phân đặt tại điểm đó.
+- **D.** Ứng suất tiếp bằng không, chỉ tồn tại ứng suất pháp hướng vào trong mặt tiếp xúc (áp suất nén).
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: C.**
+- **Đáp án: D.**
 - **Giải thích:** Khi lưu chất tĩnh thì gradient vận tốc $\frac{du}{dy} = 0 \implies \tau = 0$ (dù lưu chất có độ nhớt $\mu$ lớn bao nhiêu!). Áp suất thủy tĩnh luôn vuông góc, hướng **vào trong** mặt tiếp xúc và có độ lớn như nhau theo mọi hướng tại một điểm.
 </details>
 
@@ -71,30 +71,30 @@ Một tấm phẳng hình chữ nhật đặt chìm hoàn toàn và nghiêng gó
 
 ### Câu 2.2
 Hai điểm $M$ và $N$ có cùng độ cao hình học ($z_M = z_N$) nằm trong một hệ thống ống chữ U chứa nước và thủy ngân đứng yên không trộn lẫn. Khi nào ta được phép kết luận áp suất tại $M$ bằng áp suất tại $N$ ($p_M = p_N$)?
-- **A.** Luôn luôn có $p_M = p_N$ vì mặt phẳng nằm ngang trong trọng trường luôn là mặt đẳng áp.
-- **B.** Khi tồn tại một đường nối liên tục giữa $M$ và $N$ đi hoàn toàn trong cùng một loại chất lỏng đồng chất.
+- **A.** Khi tồn tại một đường nối liên tục giữa $M$ và $N$ đi hoàn toàn trong cùng một loại chất lỏng đồng chất.
+- **B.** Luôn luôn có $p_M = p_N$ vì mặt phẳng nằm ngang trong trọng trường luôn là mặt đẳng áp.
 - **C.** Khi $M$ nằm trong nhánh nước và $N$ nằm trong nhánh thủy ngân miễn là hai nhánh đều thông khí trời.
 - **D.** Cả 3 câu trên đều sai.
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: B.**
+- **Đáp án: A.**
 - **Giải thích:** Phương trình $z + \frac{p}{\gamma} = \text{const}$ chỉ áp dụng được cho hai điểm thuộc **cùng một khối chất lỏng đồng chất ($\gamma = \text{const}$), liên tục và đứng yên**. Nếu đi từ $M$ sang $N$ phải băng qua chất lỏng khác ($\gamma'$ khác) thì mặt phẳng ngang qua $M, N$ không còn là mặt đẳng áp!
 </details>
 
 ### Câu 2.3
 Một vật rắn đồng chất nổi cân bằng trên mặt thoáng của nước tĩnh (trọng tâm vật là $G$, tâm nổi là $B$, tâm nghiêng là $M$). Điều kiện tổng quát để vật nổi cân bằng **ổn định** đối với góc nghiêng nhỏ là:
 - **A.** Trọng tâm $G$ bắt buộc phải nằm thấp hơn tâm nổi $B$.
-- **B.** Tâm nghiêng $M$ phải nằm cao hơn trọng tâm $G$.
+- **B.** Trọng lượng của vật phải nhỏ hơn lực đẩy Archimedes.
 - **C.** Tâm nghiêng $M$ phải trùng với tâm nổi $B$.
-- **D.** Trọng lượng của vật phải nhỏ hơn lực đẩy Archimedes.
+- **D.** Tâm nghiêng $M$ phải nằm cao hơn trọng tâm $G$.
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: B.**
-- **Giải thích:** Với vật nổi (như tàu thuyền), trọng tâm $G$ thường cao hơn tâm nổi $B$ nhưng vẫn ổn định nếu **tâm nghiêng $M$ nằm cao hơn $G$** ($GM > 0$) để cặp lực $(G, F_A)$ tạo ngẫu lực hồi phục. (Còn A là điều kiện của vật **chìm hoàn toàn** vì khi chìm hoàn toàn $M \equiv B$; D sai vì khi cân bằng nổi $G_{\text{vật}} = F_A$).
+- **Đáp án: D.**
+- **Giải thích:** Với vật nổi (như tàu thuyền), trọng tâm $G$ thường cao hơn tâm nổi $B$ nhưng vẫn ổn định nếu **tâm nghiêng $M$ nằm cao hơn $G$** ($GM > 0$) để cặp lực $(G, F_A)$ tạo ngẫu lực hồi phục. (Còn A là điều kiện của vật **chìm hoàn toàn** vì khi chìm hoàn toàn $M \equiv B$; B sai vì khi cân bằng nổi $G_{\text{vật}} = F_A$).
 </details>
 
 ---
@@ -103,15 +103,15 @@ Một vật rắn đồng chất nổi cân bằng trên mặt thoáng của nư
 
 ### Câu 3.1
 Cho trường vận tốc phẳng của một dòng chảy: $\vec{u} = (2x + 3t)\vec{i} - 2y\vec{j}$ (đơn vị SI). Phát biểu nào sau đây **đúng**?
-- **A.** Chuyển động phẳng, ổn định, không nén được, không quay.
+- **A.** Chuyển động phẳng, không ổn định, không nén được, không quay.
 - **B.** Chuyển động phẳng, không ổn định, nén được, có quay.
-- **C.** Chuyển động phẳng, không ổn định, không nén được, không quay.
+- **C.** Chuyển động phẳng, ổn định, không nén được, không quay.
 - **D.** Cả 3 câu đều sai.
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: C.**
+- **Đáp án: A.**
 - **Giải thích:**
   - Có chứa biến thời gian $t$ ($u_x = 2x + 3t$) $\implies$ **không ổn định**.
   - Kiểm tra không nén được: $\frac{\partial u_x}{\partial x} + \frac{\partial u_y}{\partial y} = 2 + (-2) = 0 \implies$ thỏa mãn lưu chất **không nén được**.
@@ -121,14 +121,14 @@ Cho trường vận tốc phẳng của một dòng chảy: $\vec{u} = (2x + 3t)
 ### Câu 3.2
 Đối với **lưu chất không nén được** ($\rho = \text{const}$) chuyển động **không ổn định** trong không gian 3 chiều với vận tốc $\vec{u} = (u, v, w)$, phương trình liên tục dạng vi phân có dạng:
 - **A.** $\dfrac{\partial \rho}{\partial t} + \dfrac{\partial u}{\partial x} + \dfrac{\partial v}{\partial y} + \dfrac{\partial w}{\partial z} = 0$
-- **B.** $\dfrac{\partial u}{\partial x} + \dfrac{\partial v}{\partial y} + \dfrac{\partial w}{\partial z} = 0$
-- **C.** $\dfrac{\partial u}{\partial t} + \dfrac{\partial u}{\partial x} + \dfrac{\partial v}{\partial y} + \dfrac{\partial w}{\partial z} = 0$
+- **B.** $\dfrac{\partial u}{\partial t} + \dfrac{\partial u}{\partial x} + \dfrac{\partial v}{\partial y} + \dfrac{\partial w}{\partial z} = 0$
+- **C.** $\dfrac{\partial u}{\partial x} + \dfrac{\partial v}{\partial y} + \dfrac{\partial w}{\partial z} = 0$
 - **D.** Cả 3 câu trên đều sai.
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: B.**
+- **Đáp án: C.**
 - **Giải thích:** Đây là bẫy rất nhiều bạn mắc! Vì lưu chất **không nén được** ($\rho = \text{const}$ theo cả không gian lẫn thời gian) nên dù dòng chảy **không ổn định**, ta vẫn có $\frac{\partial \rho}{\partial t} = 0$ và rút gọn $\rho$ khỏi $\text{div}(\rho\vec{u}) = 0$, thu được $\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z} = 0$!
 </details>
 
@@ -179,13 +179,13 @@ Một ống Pitot tĩnh được đặt đối diện chiều dòng chảy ổn 
 Điều kiện nào sau đây **KHÔNG** nằm trong các điều kiện bắt buộc để áp dụng phương trình Bernoulli $z_1 + \frac{p_1}{\gamma} + \frac{u_1^2}{2g} = z_2 + \frac{p_2}{\gamma} + \frac{u_2^2}{2g}$ cho hai điểm $1, 2$ trên một đường dòng?
 - **A.** Lưu chất lý tưởng và không nén được.
 - **B.** Chuyển động ổn định.
-- **C.** Dòng chảy bắt buộc phải là dòng chảy đều ($u_1 = u_2$).
-- **D.** Lực khối tác dụng lên lưu chất chỉ có trọng lực.
+- **C.** Lực khối tác dụng lên lưu chất chỉ có trọng lực.
+- **D.** Dòng chảy bắt buộc phải là dòng chảy đều ($u_1 = u_2$).
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: C.**
+- **Đáp án: D.**
 - **Giải thích:** Phương trình Bernoulli dọc theo đường dòng hoàn toàn áp dụng được cho dòng chảy **không đều** ($u_1 \ne u_2$, ví dụ ống Venturi thắt hẹp!). Nó chỉ đòi hỏi lưu chất lý tưởng, không nén được, chuyển động ổn định và lực khối chỉ có trọng lực.
 </details>
 
@@ -195,15 +195,15 @@ Một ống Pitot tĩnh được đặt đối diện chiều dòng chảy ổn 
 
 ### Câu 5.1
 Trong phương trình động lượng áp dụng cho thể tích kiểm soát của dòng chảy ổn định không nén được: $\sum \vec{F} = \rho Q(\alpha_{02}\vec{V}_2 - \alpha_{01}\vec{V}_1)$, vế trái $\sum \vec{F}$ bao gồm:
-- **A.** Chỉ gồm lực do thành rắn tác dụng lên khối lưu chất trong thể tích kiểm soát.
-- **B.** Tổng lực khối (trọng lực) và toàn bộ lực mặt (áp lực tại các mặt cắt biên vào/ra + lực từ thành rắn) tác dụng lên khối lưu chất trong thể tích kiểm soát.
+- **A.** Tổng lực khối (trọng lực) và toàn bộ lực mặt (áp lực tại các mặt cắt biên vào/ra + lực từ thành rắn) tác dụng lên khối lưu chất trong thể tích kiểm soát.
+- **B.** Chỉ gồm lực do thành rắn tác dụng lên khối lưu chất trong thể tích kiểm soát.
 - **C.** Lực do khối lưu chất tác dụng lên thành ống kết hợp với trọng lực của thành ống.
 - **D.** Chỉ gồm chênh lệch áp lực giữa mặt cắt vào và mặt cắt ra.
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: B.**
+- **Đáp án: A.**
 - **Giải thích:** $\sum \vec{F}$ là tổng vectơ tất cả các **ngoại lực tác dụng lên khối lưu chất nằm trong thể tích kiểm soát**, gồm lực khối ($\vec{G}$) và các lực mặt ($\vec{P}_1, \vec{P}_2$ từ lưu chất bên ngoài ép vào mặt cắt biên + phản lực $\vec{R}$ từ thành rắn tác dụng vào lưu chất).
 </details>
 
@@ -211,13 +211,13 @@ Trong phương trình động lượng áp dụng cho thể tích kiểm soát c
 Xét dòng chảy tầng ổn định của chất lỏng Newton trong ống tròn thẳng có hệ số hiệu chỉnh động năng là $\alpha$ và hệ số hiệu chỉnh động lượng là $\alpha_0$. Khẳng định nào sau đây đúng?
 - **A.** $\alpha = 1,0$ và $\alpha_0 = 1,0$
 - **B.** $\alpha < \alpha_0 < 1$
-- **C.** $\alpha > \alpha_0 > 1$
-- **D.** $\alpha = \alpha_0 = 2,0$
+- **C.** $\alpha = \alpha_0 = 2,0$
+- **D.** $\alpha > \alpha_0 > 1$
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: C.**
+- **Đáp án: D.**
 - **Giải thích:** Trong chảy tầng ống tròn (phân bố parabol), $\alpha = 2,0$ và $\alpha_0 = \frac{4}{3} \approx 1,333$, do đó luôn có $\alpha > \alpha_0 > 1$.
 </details>
 
@@ -284,29 +284,29 @@ Trong khu **chảy rối thành trơn thủy lực** trên đồ thị Moody, nh
 
 ### Câu 7.1
 Hai nhánh ống (1) và (2) có chiều dài và đường kính khác nhau ($L_1 \ne L_2,\; D_1 \ne D_2$) được mắc **song song** giữa hai nút $A$ và $B$. Khi dòng chảy ổn định từ $A$ đến $B$, quan hệ nào sau đây luôn đúng?
-- **A.** $Q_1 = Q_2$ và $h_{f1} \ne h_{f2}$
+- **A.** $h_{f1} = h_{f2} = E_A - E_B$ và $Q = Q_1 + Q_2$
 - **B.** $V_1 = V_2$ và $h_{f1} = h_{f2}$
-- **C.** $h_{f1} = h_{f2} = E_A - E_B$ và $Q = Q_1 + Q_2$
+- **C.** $Q_1 = Q_2$ và $h_{f1} \ne h_{f2}$
 - **D.** Cả 3 câu đều sai.
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: C.**
+- **Đáp án: A.**
 - **Giải thích:** Mắc song song chung điểm đầu $A$ và điểm cuối $B$ nên độ giảm năng lượng (tổng tổn thất cột áp) trên hai nhánh bắt buộc bằng nhau ($h_{f1} = h_{f2} = E_A - E_B$), còn tổng lưu lượng bằng tổng lưu lượng từng nhánh ($Q = Q_1 + Q_2$).
 </details>
 
 ### Câu 7.2
 Xét dòng chảy thực (có ma sát, không có bơm hay tuabin) trong một đoạn ống nằm ngang mở rộng dần đều từ mặt cắt (1) sang mặt cắt (2) ($D_1 < D_2$). Theo chiều dòng chảy từ (1) đến (2):
 - **A.** Cả đường năng và đường đo áp đều luôn đi xuống.
-- **B.** Đường năng luôn đi xuống, còn đường đo áp có thể đi lên.
+- **B.** Đường năng nằm ngang, đường đo áp đi lên.
 - **C.** Đường năng có thể đi lên, còn đường đo áp luôn đi xuống.
-- **D.** Đường năng nằm ngang, đường đo áp đi lên.
+- **D.** Đường năng luôn đi xuống, còn đường đo áp có thể đi lên.
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: B.**
+- **Đáp án: D.**
 - **Giải thích:** Do lưu chất thực luôn có tổn thất năng lượng $h_{f(1-2)} > 0$ và không có bơm nên **Đường năng luôn phải dốc xuống** ($E_2 < E_1$). Tuy nhiên vì $D_2 > D_1 \implies V_2 < V_1$ (động năng chuyển hóa bớt thành áp năng), nếu phần giảm cột áp vận tốc $\left(\frac{V_1^2 - V_2^2}{2g}\right) > h_{f(1-2)}$ thì $z_2 + \frac{p_2}{\gamma} > z_1 + \frac{p_1}{\gamma}$, tức **Đường đo áp đi lên**!
 </details>
 
@@ -344,15 +344,15 @@ Trong ống xi-phông dẫn nước từ bể thượng lưu vắt qua một đ�
 
 ### Câu 8.2
 Thiết kế một kênh dẫn mặt cắt **hình chữ nhật** (bề rộng đáy $b$, độ sâu nước $h$) để có lợi nhất về mặt thủy lực. Tỉ số $b/h$ và bán kính thủy lực $R$ khi đó là:
-- **A.** $b = h$ và $R = \dfrac{h}{3}$
-- **B.** $b = 2h$ và $R = \dfrac{h}{2}$
+- **A.** $b = 2h$ và $R = \dfrac{h}{2}$
+- **B.** $b = h$ và $R = \dfrac{h}{3}$
 - **C.** $b = \dfrac{h}{2}$ và $R = \dfrac{h}{2}$
 - **D.** $b = 2h$ và $R = h$
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: B.**
+- **Đáp án: A.**
 - **Giải thích:** Kênh hình chữ nhật là kênh hình thang có $m = 0 \implies \frac{b}{h} = 2(\sqrt{1+0} - 0) = 2 \implies b = 2h$, và bán kính thủy lực $R_{\ln} = \frac{bh}{b+2h} = \frac{2h^2}{4h} = \frac{h}{2}$.
 </details>
 
@@ -360,13 +360,13 @@ Thiết kế một kênh dẫn mặt cắt **hình chữ nhật** (bề rộng �
 Trong các mặt cắt kênh hở dưới đây có **cùng diện tích mặt cắt ướt $A$**, cùng độ nhám $n$ và cùng độ dốc đáy $i$, mặt cắt nào dẫn được **lưu lượng $Q$ lớn nhất**?
 - **A.** Hình chữ nhật có $b = 2h$.
 - **B.** Hình tam giác vuông cân ($m = 1$).
-- **C.** Nửa hình tròn (mặt thoáng trùng với đường kính).
-- **D.** Hình thang cân có $m = \dfrac{1}{\sqrt{3}}$ (nửa lục giác đều).
+- **C.** Hình thang cân có $m = \dfrac{1}{\sqrt{3}}$ (nửa lục giác đều).
+- **D.** Nửa hình tròn (mặt thoáng trùng với đường kính).
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: C (Nửa hình tròn).**
+- **Đáp án: D (Nửa hình tròn).**
 - **Giải thích:** Trong tất cả các hình học phẳng hở có cùng diện tích $A$, **nửa hình tròn** có chu vi ướt $P$ nhỏ nhất tuyệt đối, do đó bán kính thủy lực $R = A/P$ lớn nhất và lưu lượng $Q$ lớn nhất! (Thứ nhì mới đến nửa lục giác đều D, rồi đến chữ nhật $b=2h$).
 </details>
 
@@ -401,15 +401,15 @@ Xét thế lưu bao quanh một trụ tròn bán kính $r_0$ đặt cố định
 
 ### Câu 9.3
 Chồng chập dòng chảy thẳng đều vận tốc $U_0$ qua trụ tròn bán kính $r_0$ với một xoáy tự do có lưu số $\Gamma$ đặt tại tâm trụ. Điều kiện để trên bề mặt trụ tròn chỉ còn **đúng 1 điểm dừng duy nhất** là:
-- **A.** $\lvert \Gamma \rvert = 2\pi r_0 U_0$
-- **B.** $\lvert \Gamma \rvert = 4\pi r_0 U_0$
+- **A.** $\lvert \Gamma \rvert = 4\pi r_0 U_0$
+- **B.** $\lvert \Gamma \rvert = 2\pi r_0 U_0$
 - **C.** $\Gamma = 0$
 - **D.** $\lvert \Gamma \rvert > 4\pi r_0 U_0$
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: B ($\lvert \Gamma \rvert = 4\pi r_0 U_0$).**
+- **Đáp án: A ($\lvert \Gamma \rvert = 4\pi r_0 U_0$).**
 - **Giải thích:** Điểm dừng trên mặt trụ thỏa $u_\theta = -2 U_0 \sin\theta + \frac{\Gamma}{2\pi r_0} = 0 \implies \sin\theta = \frac{\Gamma}{4\pi r_0 U_0}$. Phương trình này có đúng 1 nghiệm trên mặt trụ ($\theta = \pi/2$ hoặc $-\pi/2$) khi $\lvert \sin\theta \rvert = 1 \Longleftrightarrow \lvert \Gamma \rvert = 4\pi r_0 U_0$.
 </details>
 
@@ -421,13 +421,13 @@ Chồng chập dòng chảy thẳng đều vận tốc $U_0$ qua trụ tròn bá
 So sánh thành phần lực cản chủ yếu tác dụng lên: (1) Một tấm phẳng mỏng nhẵn đặt **song song** với vectơ vận tốc dòng tới; và (2) Cùng tấm phẳng đó đặt **vuông góc** với vectơ vận tốc dòng tới:
 - **A.** Trường hợp (1) chủ yếu là lực cản áp suất; trường hợp (2) chủ yếu là lực cản ma sát.
 - **B.** Cả hai trường hợp đều chủ yếu là lực cản ma sát.
-- **C.** Trường hợp (1) chủ yếu là lực cản ma sát; trường hợp (2) chủ yếu là lực cản áp suất.
-- **D.** Cả hai trường hợp đều có lực cản bằng không nếu số Reynolds lớn.
+- **C.** Cả hai trường hợp đều có lực cản bằng không nếu số Reynolds lớn.
+- **D.** Trường hợp (1) chủ yếu là lực cản ma sát; trường hợp (2) chủ yếu là lực cản áp suất.
 
 <details>
 <summary><b>👉 Xem đáp án & giải thích</b></summary>
 
-- **Đáp án: C.**
+- **Đáp án: D.**
 - **Giải thích:** Tấm mỏng đặt song song dòng tới hầu như không có diện tích chắn gió vuông góc và không tách dòng nên lực cản gần như hoàn toàn là **lực cản ma sát**. Ngược lại khi đặt vuông góc dòng tới, ứng suất tiếp song song mặt tấm (vuông góc chiều dòng chảy nên không chiếu lên phương lực cản $F_D$), lực cản hoàn toàn do chênh lệch áp suất mặt trước và vùng xoáy tách dòng mặt sau (**lực cản áp suất**).
 </details>
 

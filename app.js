@@ -3,15 +3,17 @@
 
   const DOCS = [
     { id: "readme", path: "README.md", title: "Ma trận Đề thi & Top 10 Bẫy", badge: "2.0đ", group: "overview" },
-    { id: "ch1", path: "chuong/01-mo-dau-tinh-chat-luu-chat.md", title: "Ch.1 – Mở đầu & Tính chất", badge: "0.2đ", group: "chapters" },
-    { id: "ch2", path: "chuong/02-tinh-hoc-luu-chat.md", title: "Ch.2 – Tĩnh học lưu chất", badge: "0.2đ", group: "chapters" },
-    { id: "ch3", path: "chuong/03-dong-hoc-va-phuong-trinh-lien-tuc.md", title: "Ch.3 – Động học & PT Liên tục", badge: "0.2đ", group: "chapters" },
-    { id: "ch4", path: "chuong/04-dong-luc-hoc-bernoulli-dong-luong.md", title: "Ch.4 – Bernoulli & Động lượng", badge: "0.4đ", high: true, group: "chapters" },
-    { id: "ch5", path: "chuong/05-duong-ong-ton-that-va-thuy-luc.md", title: "Ch.5 – Đường ống & Đồ thị Moody", badge: "0.4đ", high: true, group: "chapters" },
-    { id: "ch6", path: "chuong/06-dong-chay-deu-trong-kenh-ho.md", title: "Ch.6 – Dòng đều kênh hở", badge: "0.2đ", group: "chapters" },
-    { id: "ch7", path: "chuong/07-chuyen-dong-phang-co-the.md", title: "Ch.7 – Thế lưu phẳng", badge: "0.2đ", group: "chapters" },
-    { id: "ch8", path: "chuong/08-lop-bien-luc-can-va-luc-nang.md", title: "Ch.8 – Lớp biên, Cản & Nâng", badge: "0.2đ", group: "chapters" },
-    { id: "solved", path: "de-thi-va-luyen-tap/giai-chi-tiet-ly-thuyet-CHK-251-252.md", title: "Giải chi tiết Đề CHK 251 & 252", badge: "20 câu", group: "exams" },
+    { id: "cheatsheet-md", path: "chuong/09-cheat-sheet-cong-thuc-toan-A4.md", title: "Tổng hợp Công thức Toán A4", badge: "8.0đ", high: true, group: "overview" },
+    { id: "ch1", path: "chuong/01-mo-dau-tinh-chat-luu-chat.md", title: "Ch.1 – Mở đầu & Tính chất", badge: "LT+BT", group: "chapters" },
+    { id: "ch2", path: "chuong/02-tinh-hoc-luu-chat.md", title: "Ch.2 – Tĩnh học lưu chất", badge: "1.2đ", group: "chapters" },
+    { id: "ch3", path: "chuong/03-dong-hoc-va-phuong-trinh-lien-tuc.md", title: "Ch.3 – Động học & PT Liên tục", badge: "LT+BT", group: "chapters" },
+    { id: "ch4", path: "chuong/04-dong-luc-hoc-bernoulli-dong-luong.md", title: "Ch.4 – Bernoulli & Động lượng", badge: "2.4đ", high: true, group: "chapters" },
+    { id: "ch5", path: "chuong/05-duong-ong-ton-that-va-thuy-luc.md", title: "Ch.5 – Đường ống & Đồ thị Moody", badge: "2.4đ", high: true, group: "chapters" },
+    { id: "ch6", path: "chuong/06-dong-chay-deu-trong-kenh-ho.md", title: "Ch.6 – Dòng đều kênh hở", badge: "1.2đ", group: "chapters" },
+    { id: "ch7", path: "chuong/07-chuyen-dong-phang-co-the.md", title: "Ch.7 – Thế lưu phẳng", badge: "1.2đ", group: "chapters" },
+    { id: "ch8", path: "chuong/08-lop-bien-luc-can-va-luc-nang.md", title: "Ch.8 – Lớp biên, Cản & Nâng", badge: "1.2đ", group: "chapters" },
+    { id: "solved", path: "de-thi-va-luyen-tap/giai-chi-tiet-ly-thuyet-CHK-251-252.md", title: "Giải 20 câu Lý thuyết 251 & 252", badge: "20 câu", group: "exams" },
+    { id: "bai-toan", path: "de-thi-va-luyen-tap/giai-bai-toan-CHK-251-252.md", title: "Giải 19 bài toán CHK 251 & 252", badge: "8.0đ", high: true, group: "exams" },
     { id: "bank-md", path: "de-thi-va-luyen-tap/ngan-hang-30-cau-trac-nghiem-tu-luyen.md", title: "30 câu Tự luyện (Bản đọc)", badge: "30 câu", group: "exams" }
   ];
 
@@ -27,6 +29,8 @@
   let activeQuestions = [];
   let userAnswers = {}; // questionId -> chosenIndex
   let wrongSet = loadWrongSet();
+  let examMode = false; // true: chỉ chấm khi bấm Nộp bài
+  let submitted = false;
 
   function loadWrongSet() {
     try {
@@ -114,7 +118,8 @@
     text = text.replace(/\$\$([\s\S]+?)\$\$/g, function (_, tex) {
       const idx = mathTokens.length;
       mathTokens.push({ tex: tex.trim(), display: true });
-      return `\n\n<div class="math-block">@@MATH_${idx}@@</div>\n\n`;
+      // Giữ nguyên vị trí: chèn dòng trống ở đây sẽ làm vỡ danh sách và khung ghi chú
+      return `@@MATH_${idx}@@`;
     });
 
     // Protect inline math $...$
@@ -157,8 +162,15 @@
       });
     }
 
+    // Bảng nhiều cột: đặt bề rộng tối thiểu để cuộn ngang thay vì bóp cột trên điện thoại
+    html = html.replace(/<table>([\s\S]*?)<\/tr>/g, function (full, head) {
+      const cols = (head.match(/<th/g) || []).length;
+      const cls = cols >= 6 ? "cols-many" : cols >= 3 ? "cols-mid" : "";
+      return cls ? full.replace("<table>", `<table class="${cls}">`) : full;
+    });
+
     // Wrap tables for horizontal scroll on mobile
-    html = html.replace(/<table>/g, '<div class="table-wrap"><table>').replace(/<\/table>/g, "</table></div>");
+    html = html.replace(/<table( class="[^"]*")?>/g, '<div class="table-wrap"><table$1>').replace(/<\/table>/g, "</table></div>");
 
     return html;
   }
@@ -176,7 +188,25 @@
     return stack.join("/");
   }
 
+  // Mỗi chương có link riêng: #/ch4, #/thi-thu ... để tải lại trang hoặc gửi link không bị về trang đầu
+  function setHash(id) {
+    const h = "#/" + id;
+    if (location.hash !== h) history.pushState(null, "", h);
+  }
+
+  function route() {
+    const id = location.hash.replace(/^#\/?/, "");
+    if (id === "thi-thu") {
+      setMode("quiz", true);
+      return;
+    }
+    const doc = DOCS.find(function (d) { return d.id === id; }) || DOCS[0];
+    loadDoc(doc.path);
+  }
+
   async function loadDoc(docPath, anchorId) {
+    const known = DOCS.find(function (d) { return d.path === docPath; });
+    if (known && (location.hash || known.id !== "readme")) setHash(known.id);
     currentDocPath = docPath;
     if (currentMode !== "study") {
       setMode("study", false);
@@ -306,6 +336,12 @@
     document.getElementById("view-quiz").classList.toggle("hidden", mode !== "quiz");
     updateSidebarActive();
     closeMobileSidebar();
+    if (mode === "quiz") {
+      setHash("thi-thu");
+    } else if (resetScroll) {
+      const cur = DOCS.find(function (d) { return d.path === currentDocPath; });
+      if (cur) setHash(cur.id);
+    }
 
     if (mode === "quiz" && activeQuestions.length === 0) {
       applyQuizPreset("matrix10");
@@ -370,6 +406,7 @@
   function rebuildQuestionList() {
     const bank = window.QUIZ_BANK || [];
     userAnswers = {};
+    submitted = false;
 
     if (currentPreset === "matrix10") {
       activeQuestions = generateMatrix10Exam();
@@ -425,6 +462,14 @@
       stem.className = "q-stem";
       stem.innerHTML = renderMathInString(q.stem);
 
+      if (q.img) {
+        const fig = document.createElement("img");
+        fig.className = "q-img";
+        fig.src = q.img;
+        fig.alt = "Hình vẽ " + q.sourceLabel;
+        stem.appendChild(fig);
+      }
+
       const optsWrap = document.createElement("div");
       optsWrap.className = "q-options";
 
@@ -448,12 +493,48 @@
       card.appendChild(explainEl);
       listEl.appendChild(card);
     });
+
+    if (examMode) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn-primary btn-submit";
+      btn.textContent = "Nộp bài và chấm điểm";
+      btn.addEventListener("click", submitExam);
+      listEl.appendChild(btn);
+    }
+  }
+
+  function submitExam() {
+    const blank = activeQuestions.filter(function (q) { return userAnswers[q.id] === undefined; }).length;
+    if (blank > 0 && !window.confirm(`Còn ${blank} câu chưa làm. Vẫn nộp bài?`)) return;
+    submitted = true;
+    activeQuestions.forEach(function (q) {
+      const card = document.getElementById("qcard-" + q.id);
+      gradeQuestion(q, userAnswers[q.id], card.querySelector(".q-options"), card.querySelector(".q-explain"));
+    });
+    const btn = document.querySelector(".btn-submit");
+    if (btn) btn.remove();
+    updateScoreDisplay();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   function handleAnswerClick(q, chosenIdx, optsWrap, explainEl) {
+    if (submitted) return;
+    if (examMode) {
+      userAnswers[q.id] = chosenIdx; // còn được đổi đáp án cho tới khi nộp
+      optsWrap.querySelectorAll(".q-opt-btn").forEach(function (btn, idx) {
+        btn.classList.toggle("picked", idx === chosenIdx);
+      });
+      updateScoreDisplay();
+      return;
+    }
     if (userAnswers[q.id] !== undefined) return;
     userAnswers[q.id] = chosenIdx;
+    gradeQuestion(q, chosenIdx, optsWrap, explainEl);
+    updateScoreDisplay();
+  }
 
+  function gradeQuestion(q, chosenIdx, optsWrap, explainEl) {
     const isCorrect = chosenIdx === q.answer;
     if (isCorrect) {
       wrongSet.delete(q.id);
@@ -466,6 +547,7 @@
     const buttons = optsWrap.querySelectorAll(".q-opt-btn");
     buttons.forEach(function (btn, idx) {
       btn.disabled = true;
+      btn.classList.remove("picked");
       if (idx === q.answer) {
         btn.classList.add("correct");
       } else if (idx === chosenIdx && !isCorrect) {
@@ -476,11 +558,12 @@
     const letters = ["A", "B", "C", "D"];
     const statusText = isCorrect
       ? `<b>Chính xác (+0,20đ)!</b> Đáp án đúng là <b>${letters[q.answer]}</b>.`
+      : chosenIdx === undefined
+      ? `<b>Bỏ trống.</b> Đáp án đúng là <b>${letters[q.answer]}</b>.`
       : `<b>Chưa đúng!</b> Bạn chọn ${letters[chosenIdx]}, đáp án đúng phải là <b>${letters[q.answer]}</b>.`;
 
     explainEl.className = "q-explain " + (isCorrect ? "is-correct" : "is-wrong");
     explainEl.innerHTML = `${statusText}<div style="margin-top:6px">${renderMathInString(q.explain)}</div>`;
-    updateScoreDisplay();
   }
 
   function updateScoreDisplay() {
@@ -494,6 +577,12 @@
         if (userAnswers[q.id] === q.answer) correct++;
       }
     });
+
+    if (examMode && !submitted) {
+      document.getElementById("score-points").textContent = "Đang làm bài";
+      document.getElementById("score-meta").textContent = `Đã chọn ${answered}/${total} câu`;
+      return;
+    }
 
     const pts = (correct * 0.2).toFixed(2).replace(".", ",");
     const maxPts = (total * 0.2).toFixed(2).replace(".", ",");
@@ -559,6 +648,11 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
+    document.getElementById("exam-mode").addEventListener("change", function (e) {
+      examMode = e.target.checked;
+      rebuildQuestionList();
+    });
+
     const menuBtn = document.getElementById("menu-toggle");
     const sidebar = document.getElementById("sidebar");
     const backdrop = document.getElementById("sidebar-backdrop");
@@ -577,6 +671,7 @@
     buildSlotFilter();
     updatePresetButtons();
     initEvents();
-    loadDoc("README.md");
+    window.addEventListener("popstate", route);
+    route();
   });
 })();

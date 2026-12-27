@@ -163,7 +163,7 @@ window.QUIZ_BANK = [
     sourceLabel: "Đề CHK 251 – Câu 10",
     slotId: 10,
     cdr: "LO.2.2 • C8.2",
-    stem: "Xét một cánh máy bay đang tạo lực nâng hướng lên:",
+    stem: "Xét một cánh máy bay:",
     options: [
       "Vận tốc khí ở mặt dưới cánh nhỏ hơn ở mặt trên, áp suất khí ở mặt dưới cánh lớn hơn ở mặt trên.",
       "Vận tốc khí ở mặt dưới cánh lớn hơn ở mặt trên, áp suất khí ở mặt dưới cánh lớn hơn ở mặt trên.",
@@ -171,7 +171,7 @@ window.QUIZ_BANK = [
       "Cả ba câu trên đều sai."
     ],
     answer: 0,
-    explain: "Dòng khí qua mặt trên cánh có vận tốc lớn hơn mặt dưới ($v_{\\text{dưới}} < v_{\\text{trên}}$). Theo định luật Bernoulli, nơi vận tốc nhỏ hơn thì áp suất tĩnh lớn hơn nên $p_{\\text{dưới}} > p_{\\text{trên}}$, tạo lực nâng hướng lên (A đúng)."
+    explain: "Xét cánh đang tạo lực nâng hướng lên: dòng khí qua mặt trên cánh có vận tốc lớn hơn mặt dưới ($v_{\\text{dưới}} < v_{\\text{trên}}$). Theo định luật Bernoulli, nơi vận tốc nhỏ hơn thì áp suất tĩnh lớn hơn nên $p_{\\text{dưới}} > p_{\\text{trên}}$, tạo lực nâng hướng lên (A đúng)."
   },
 
   // ==================== ĐỀ THI THẬT CHK 252 (10 CÂU) ====================
@@ -181,7 +181,8 @@ window.QUIZ_BANK = [
     sourceLabel: "Đề CHK 252 – Câu 1",
     slotId: 4,
     cdr: "LO.1.3 • C4.2.1",
-    stem: "Cho các điểm $A, B, C, D$ trên họ các đường dòng thẳng song song nằm ngang (trong đó $A$ và $B$ cùng nằm trên một đường thẳng đứng vuông góc với các đường dòng; $C, D$ nằm lệch trên các đường dòng khác ở phía hạ lưu). Giả sử lưu chất lý tưởng. Lựa chọn câu đúng:",
+    stem: "Cho các điểm $A, B, C, D$ và các đường dòng của một dòng chảy như hình bên. Giả sử lưu chất lý tưởng. Lựa chọn câu đúng:",
+    img: "assets/de/252-1.png",
     options: [
       "$z_A + \\dfrac{p_A}{\\gamma} = z_B + \\dfrac{p_B}{\\gamma}$",
       "$z_A + \\dfrac{p_A}{\\gamma} + \\dfrac{u_A^2}{2g} = z_C + \\dfrac{p_C}{\\gamma} + \\dfrac{u_C^2}{2g}$",
@@ -189,7 +190,7 @@ window.QUIZ_BANK = [
       "$z_A + \\dfrac{p_A}{\\gamma} + \\dfrac{u_A^2}{2g} = z_D + \\dfrac{p_D}{\\gamma} + \\dfrac{u_D^2}{2g}$"
     ],
     answer: 0,
-    explain: "Trên mặt cắt thẳng đứng $AB$ vuông góc với các đường dòng thẳng song song ($R = \\infty \\Rightarrow a_n = 0$), chiếu PT Euler lên phương pháp tuyến luôn cho phân bố áp suất thủy tĩnh $z_A + \\frac{p_A}{\\gamma} = z_B + \\frac{p_B}{\\gamma}$ (A đúng). B và D sai vì các điểm không cùng nằm trên một đường dòng và đề chưa cho dòng chảy ổn định."
+    explain: "$AB$ vuông góc với các đường dòng thẳng song song nên áp suất trên đó phân bố theo thủy tĩnh (A đúng). B, D sai: $A$ khác đường dòng với $C$ và $D$ nên không viết Bernoulli được. C: $A$ và $C$ khác cả mặt cắt lẫn đường dòng; nó chỉ đúng khi có thêm giả thiết ổn định và không nén được, mà đề không cho."
   },
   {
     id: "252-2",
@@ -213,7 +214,8 @@ window.QUIZ_BANK = [
     sourceLabel: "Đề CHK 252 – Câu 3",
     slotId: 2,
     cdr: "LO.1.2 • C2.2.1",
-    stem: "Bình hở chứa 2 chất lỏng không trộn lẫn đứng yên (lớp trên nhẹ $\\gamma_1$ dày $h_1$, lớp dưới nặng $\\gamma_2 > \\gamma_1$). Hai ống áp kế đầu hở lần lượt cắm vào lớp trên và lớp dưới. Ba hình đề cho vẽ mực chất lỏng ống dưới lần lượt: (Hình 1) cao hơn mặt thoáng; (Hình 2) bằng mặt thoáng; (Hình 3) thấp hơn cả mặt phân cách. Chọn đáp án đúng:",
+    stem: "Bình chứa 2 chất lỏng ở trạng thái tĩnh như hình vẽ. Đầu các ống đều hở. Mực chất lỏng trong các ống áp kế của hình nào được vẽ đúng:",
+    img: "assets/de/252-3.png",
     options: [
       "Hình 3",
       "Hình 2",
@@ -221,7 +223,7 @@ window.QUIZ_BANK = [
       "Cả 3 đều sai"
     ],
     answer: 3,
-    explain: "Tính từ mặt phân cách, cột chất lỏng $\\gamma_2$ trong ống dưới phải dâng cao một đoạn $H_2 = \\frac{\\gamma_1}{\\gamma_2}h_1$. Vì $0 < H_2 < h_1$, mực chất lỏng ống dưới phải nằm CAO HƠN mặt phân cách nhưng THẤP HƠN mặt thoáng bình. Cả 3 hình đều sai (D)."
+    explain: "Hai ống bên đều nối vào chất lỏng nặng ở dưới nên mực trong hai ống phải bằng nhau (loại Hình 1, Hình 3). Tính từ mặt phân cách, cột chất lỏng nặng cao $H_2 = \\frac{\\gamma_1}{\\gamma_2}h_1 < h_1$ nên phải thấp hơn mặt thoáng chất lỏng nhẹ ở cổ bình (loại Hình 2 vì vẽ cao hơn). Chọn D."
   },
   {
     id: "252-4",
@@ -229,7 +231,8 @@ window.QUIZ_BANK = [
     sourceLabel: "Đề CHK 252 – Câu 4",
     slotId: 10,
     cdr: "LO.2.2 • C8.2",
-    stem: "Tấm phẳng đặt nghiêng (góc tấn dương) đón dòng chuyển động tới vận tốc $U$. Gọi $p_1$ và $p_2$ lần lượt là áp suất dư tác dụng lên mặt dưới và mặt trên của tấm phẳng. Nếu $p_1 > 0$, lực nâng (hướng lên) tác dụng lên cánh trong trường hợp nào sau đây là nhỏ nhất:",
+    stem: "Tấm phẳng được đặt nghiêng so với dòng chuyển động tới với vận tốc $U$ như hình. Gọi $p_1$ và $p_2$ lần lượt là áp suất tác dụng lên mặt dưới và mặt trên của tấm phẳng. Nếu $p_1$ có giá trị dương, lực nâng (hướng lên) tác dụng lên cánh trong trường hợp nào sau đây là nhỏ nhất:",
+    img: "assets/de/252-4.png",
     options: [
       "$p_2 > 0$",
       "Lực nâng chỉ phụ thuộc $p_1$, không phụ thuộc $p_2$",
@@ -261,7 +264,8 @@ window.QUIZ_BANK = [
     sourceLabel: "Đề CHK 252 – Câu 6",
     slotId: 7,
     cdr: "LO.2.1 • C5.2.2",
-    stem: "Hệ thống 3 bồn chứa có cao độ mặt thoáng $z_2 > z_1 > z_3$ (bồn 2 cao nhất, bồn 1 ở giữa, bồn 3 thấp nhất), bỏ qua tổn thất cục bộ. Tại nút giao $J$ gắn ống thông khí trời quan sát mực nước $E_J$. Hãy chọn câu đúng nhất:",
+    stem: "Một hệ thống 3 bồn chứa như hình vẽ có các tổn thất cục bộ nhỏ không đáng kể. Nếu tại $J$ người ta gắn một ống thông với khí trời để quan sát mực nước $E_J$ trong ống. Hãy chọn câu đúng nhất:",
+    img: "assets/de/252-6.png",
     options: [
       "Nước có thể chảy từ bồn 3 vào $J$.",
       "Nước luôn chảy từ $J$ vào bồn 2 và 3.",
@@ -277,7 +281,8 @@ window.QUIZ_BANK = [
     sourceLabel: "Đề CHK 252 – Câu 7",
     slotId: 7,
     cdr: "LO.2.1 • C5.2.2",
-    stem: "Xét dòng chảy ổn định của lưu chất không nén được trong ống nằm ngang có đường năng nằm ngang. Đường cột nước đo áp tại mặt cắt $B$ nhô cao sát đường năng nhất, còn tại $A$ và $C$ nằm thấp hơn tại $B$. Gọi $V$ là vận tốc trung bình, phát biểu đúng là:",
+    stem: "Xét dòng chảy ổn định của lưu chất không nén được trong ống nằm ngang dưới tác dụng của trọng lực. Giả sử đường năng nằm ngang như trong hình vẽ và $V$ là vận tốc trung bình. Hãy chọn phát biểu đúng:",
+    img: "assets/de/252-7.png",
     options: [
       "$V_B < V_C$",
       "$V_B > V_C$",
@@ -293,7 +298,7 @@ window.QUIZ_BANK = [
     sourceLabel: "Đề CHK 252 – Câu 8",
     slotId: 1,
     cdr: "LO.1.1 • C1.2",
-    stem: "Chọn câu đúng nhất trong các câu sau đây về ứng suất ma sát nhớt:",
+    stem: "Chọn câu đúng nhất trong các câu sau đây:",
     options: [
       "Ứng suất ma sát phụ thuộc vào loại lưu chất.",
       "Ứng suất ma sát không phụ thuộc vào nhiệt độ của lưu chất.",
@@ -309,7 +314,8 @@ window.QUIZ_BANK = [
     sourceLabel: "Đề CHK 252 – Câu 9",
     slotId: 5,
     cdr: "LO.1.3 • C4.2.2",
-    stem: "So sánh hệ số hiệu chỉnh động lượng $\\alpha_0$ của 3 phân bố vận tốc: (1) Phân bố đều phẳng hình chữ nhật; (2) Phân bố parabol nhọn chảy tầng; (3) Phân bố cong tù đầy đặn chảy rối:",
+    stem: "Hãy so sánh hệ số hiệu chỉnh động lượng $\\alpha_0$ của ba phân bố vận tốc tương ứng trên hình, ta có:",
+    img: "assets/de/252-9.png",
     options: [
       "$\\alpha_{0,1} > \\alpha_{0,2}$",
       "$\\alpha_{0,2} > \\alpha_{0,3}$",
@@ -317,7 +323,7 @@ window.QUIZ_BANK = [
       "$\\alpha_{0,3} > \\alpha_{0,2}$"
     ],
     answer: 1,
-    explain: "Phân bố vận tốc càng không đều (càng nhọn) thì $\\alpha_0$ càng lớn: đều phẳng $\\alpha_{0,1} = 1,0 <$ chảy rối $\\alpha_{0,3} \\approx 1,03 <$ chảy tầng parabol $\\alpha_{0,2} \\approx 1,33 \\Rightarrow \\alpha_{0,2} > \\alpha_{0,3}$ (B đúng)."
+    explain: "Càng không đều thì $\\alpha_0$ càng lớn. (1) đều: $\\alpha_0 = 1$. (2) dạng tam giác, $u$ tăng bậc nhất từ khoảng 0: $\\alpha_0 \\approx \\frac{4}{3}$. (3) đầy đặn: chỉ lớn hơn 1 một chút. Vậy $\\alpha_{0,2} > \\alpha_{0,3} > \\alpha_{0,1}$ (B đúng)."
   },
   {
     id: "252-10",
@@ -363,10 +369,10 @@ window.QUIZ_BANK = [
     options: [
       "Ứng suất tiếp bằng không, chỉ tồn tại ứng suất pháp hướng ra ngoài mặt tiếp xúc (ứng suất kéo).",
       "Tồn tại cả ứng suất tiếp và ứng suất pháp tùy thuộc vào độ nhớt $\\mu$ của lưu chất.",
-      "Ứng suất tiếp bằng không, chỉ tồn tại ứng suất pháp hướng vào trong mặt tiếp xúc (áp suất nén).",
-      "Áp suất thủy tĩnh tại một điểm phụ thuộc vào góc nghiêng của diện tích vi phân đặt tại điểm đó."
+      "Áp suất thủy tĩnh tại một điểm phụ thuộc vào góc nghiêng của diện tích vi phân đặt tại điểm đó.",
+      "Ứng suất tiếp bằng không, chỉ tồn tại ứng suất pháp hướng vào trong mặt tiếp xúc (áp suất nén)."
     ],
-    answer: 2,
+    answer: 3,
     explain: "Khi lưu chất đứng yên thì $\\frac{du}{dy} = 0 \\Rightarrow \\tau = 0$ với mọi lưu chất. Áp suất thủy tĩnh luôn vuông góc, hướng vào trong mặt tiếp xúc và bằng nhau theo mọi phương tại một điểm."
   },
   {
@@ -409,12 +415,12 @@ window.QUIZ_BANK = [
     cdr: "LO.1.2 • C2.2.1",
     stem: "Hai điểm $M$ và $N$ có cùng độ cao hình học ($z_M = z_N$) trong một hệ thống ống chữ U chứa nước và thủy ngân đứng yên. Khi nào ta kết luận được $p_M = p_N$?",
     options: [
-      "Luôn luôn có $p_M = p_N$ vì mặt phẳng nằm ngang trong trọng trường luôn là mặt đẳng áp.",
       "Khi tồn tại một đường nối liên tục giữa $M$ và $N$ đi hoàn toàn trong cùng một loại chất lỏng đồng chất.",
+      "Luôn luôn có $p_M = p_N$ vì mặt phẳng nằm ngang trong trọng trường luôn là mặt đẳng áp.",
       "Khi $M$ nằm trong nhánh nước và $N$ nằm trong nhánh thủy ngân miễn là hai nhánh thông khí trời.",
       "Cả 3 câu trên đều sai."
     ],
-    answer: 1,
+    answer: 0,
     explain: "Phương trình thủy tĩnh $z + \\frac{p}{\\gamma} = \\text{const}$ chỉ áp dụng được giữa hai điểm thuộc cùng một khối chất lỏng đồng chất ($\\gamma = \\text{const}$), liên tục và đứng yên."
   },
   {
@@ -426,11 +432,11 @@ window.QUIZ_BANK = [
     stem: "Một vật rắn nổi cân bằng trên mặt thoáng nước tĩnh (trọng tâm $G$, tâm nổi $B$, tâm nghiêng $M$). Điều kiện tổng quát để vật nổi cân bằng ổn định đối với góc nghiêng nhỏ là:",
     options: [
       "Trọng tâm $G$ bắt buộc phải nằm thấp hơn tâm nổi $B$.",
-      "Tâm nghiêng $M$ phải nằm cao hơn trọng tâm $G$.",
+      "Trọng lượng vật phải nhỏ hơn lực đẩy Archimedes.",
       "Tâm nghiêng $M$ phải trùng với tâm nổi $B$.",
-      "Trọng lượng vật phải nhỏ hơn lực đẩy Archimedes."
+      "Tâm nghiêng $M$ phải nằm cao hơn trọng tâm $G$."
     ],
-    answer: 1,
+    answer: 3,
     explain: "Với vật nổi trên mặt thoáng, điều kiện ổn định là chiều cao tâm nghiêng dương ($GM > 0$), tức tâm nghiêng $M$ nằm cao hơn trọng tâm $G$ (còn $G$ thấp hơn $B$ là điều kiện của vật chìm hoàn toàn)."
   },
   {
@@ -441,13 +447,13 @@ window.QUIZ_BANK = [
     cdr: "LO.1.3 • C3.2.1/2",
     stem: "Cho trường vận tốc phẳng: $\\vec{u} = (2x + 3t)\\vec{i} - 2y\\vec{j}$ (đơn vị SI). Phát biểu nào sau đây đúng?",
     options: [
-      "Chuyển động phẳng, ổn định, không nén được, không quay.",
-      "Chuyển động phẳng, không ổn định, nén được, có quay.",
       "Chuyển động phẳng, không ổn định, không nén được, không quay.",
+      "Chuyển động phẳng, không ổn định, nén được, có quay.",
+      "Chuyển động phẳng, ổn định, không nén được, không quay.",
       "Cả 3 câu đều sai."
     ],
-    answer: 2,
-    explain: "Có chứa $t \\Rightarrow$ không ổn định; $\\frac{\\partial u_x}{\\partial x} + \\frac{\\partial u_y}{\\partial y} = 2 - 2 = 0 \\Rightarrow$ không nén được; $\\omega_z = \\frac{1}{2}(0 - 0) = 0 \\Rightarrow$ không quay (C đúng)."
+    answer: 0,
+    explain: "Có chứa $t \\Rightarrow$ không ổn định; $\\frac{\\partial u_x}{\\partial x} + \\frac{\\partial u_y}{\\partial y} = 2 - 2 = 0 \\Rightarrow$ không nén được; $\\omega_z = \\frac{1}{2}(0 - 0) = 0 \\Rightarrow$ không quay."
   },
   {
     id: "p-3-2",
@@ -458,12 +464,12 @@ window.QUIZ_BANK = [
     stem: "Đối với lưu chất không nén được ($\\rho = \\text{const}$) chuyển động không ổn định trong không gian 3 chiều $\\vec{u} = (u, v, w)$, phương trình liên tục dạng vi phân là:",
     options: [
       "$\\dfrac{\\partial \\rho}{\\partial t} + \\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial v}{\\partial y} + \\dfrac{\\partial w}{\\partial z} = 0$",
-      "$\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial v}{\\partial y} + \\dfrac{\\partial w}{\\partial z} = 0$",
       "$\\dfrac{\\partial u}{\\partial t} + \\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial v}{\\partial y} + \\dfrac{\\partial w}{\\partial z} = 0$",
+      "$\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial v}{\\partial y} + \\dfrac{\\partial w}{\\partial z} = 0$",
       "Cả 3 câu trên đều sai."
     ],
-    answer: 1,
-    explain: "Vì $\\rho = \\text{const}$ theo cả không gian và thời gian nên dù dòng không ổn định vẫn có $\\frac{\\partial \\rho}{\\partial t} = 0$ và rút gọn được $\\rho$, cho $\\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y} + \\frac{\\partial w}{\\partial z} = 0$ (B đúng)."
+    answer: 2,
+    explain: "Vì $\\rho = \\text{const}$ theo cả không gian và thời gian nên dù dòng không ổn định vẫn có $\\frac{\\partial \\rho}{\\partial t} = 0$ và rút gọn được $\\rho$, cho $\\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y} + \\frac{\\partial w}{\\partial z} = 0$."
   },
   {
     id: "p-3-3",
@@ -523,10 +529,10 @@ window.QUIZ_BANK = [
     options: [
       "Lưu chất lý tưởng và không nén được.",
       "Chuyển động ổn định.",
-      "Dòng chảy bắt buộc phải là dòng chảy đều ($u_1 = u_2$).",
-      "Lực khối tác dụng lên lưu chất chỉ có trọng lực."
+      "Lực khối tác dụng lên lưu chất chỉ có trọng lực.",
+      "Dòng chảy bắt buộc phải là dòng chảy đều ($u_1 = u_2$)."
     ],
-    answer: 2,
+    answer: 3,
     explain: "Phương trình Bernoulli hoàn toàn áp dụng được cho dòng chảy không đều ($u_1 \\ne u_2$, ví dụ ống thắt Venturi)."
   },
   {
@@ -537,12 +543,12 @@ window.QUIZ_BANK = [
     cdr: "LO.1.3 • C4.2.2",
     stem: "Trong phương trình động lượng $\\sum \\vec{F} = \\rho Q(\\alpha_{02}\\vec{V}_2 - \\alpha_{01}\\vec{V}_1)$, vế trái $\\sum \\vec{F}$ bao gồm:",
     options: [
-      "Chỉ gồm lực do thành rắn tác dụng lên khối lưu chất trong thể tích kiểm soát.",
       "Tổng lực khối (trọng lực) và toàn bộ lực mặt (áp lực tại các mặt cắt biên + lực từ thành rắn) tác dụng lên khối lưu chất trong thể tích kiểm soát.",
+      "Chỉ gồm lực do thành rắn tác dụng lên khối lưu chất trong thể tích kiểm soát.",
       "Lực do khối lưu chất tác dụng lên thành ống kết hợp với trọng lực của thành ống.",
       "Chỉ gồm chênh lệch áp lực giữa mặt cắt vào và mặt cắt ra."
     ],
-    answer: 1,
+    answer: 0,
     explain: "$\\sum \\vec{F}$ là tổng tất cả các ngoại lực (lực khối + lực mặt trên toàn bộ biên của thể tích kiểm soát) tác dụng lên khối lưu chất bên trong thể tích kiểm soát."
   },
   {
@@ -555,10 +561,10 @@ window.QUIZ_BANK = [
     options: [
       "$\\alpha = 1,0$ và $\\alpha_0 = 1,0$",
       "$\\alpha < \\alpha_0 < 1$",
-      "$\\alpha > \\alpha_0 > 1$",
-      "$\\alpha = \\alpha_0 = 2,0$"
+      "$\\alpha = \\alpha_0 = 2,0$",
+      "$\\alpha > \\alpha_0 > 1$"
     ],
-    answer: 2,
+    answer: 3,
     explain: "Trong chảy tầng ống tròn (parabol), $\\alpha = 2,0$ và $\\alpha_0 = \\frac{4}{3} \\approx 1,333$, do đó $\\alpha > \\alpha_0 > 1$."
   },
   {
@@ -633,12 +639,12 @@ window.QUIZ_BANK = [
     cdr: "LO.2.1 • C5.2.2",
     stem: "Hai nhánh ống (1) và (2) có kích thước khác nhau ($L_1 \\ne L_2, D_1 \\ne D_2$) mắc song song giữa hai nút $A$ và $B$. Khi dòng chảy ổn định từ $A$ đến $B$, quan hệ luôn đúng là:",
     options: [
-      "$Q_1 = Q_2$ và $h_{f1} \\ne h_{f2}$",
-      "$V_1 = V_2$ và $h_{f1} = h_{f2}$",
       "$h_{f1} = h_{f2} = E_A - E_B$ và $Q = Q_1 + Q_2$",
+      "$V_1 = V_2$ và $h_{f1} = h_{f2}$",
+      "$Q_1 = Q_2$ và $h_{f1} \\ne h_{f2}$",
       "Cả 3 câu đều sai."
     ],
-    answer: 2,
+    answer: 0,
     explain: "Hai nhánh song song chung điểm đầu $A$ và điểm cuối $B$ nên tổng tổn thất cột áp trên hai nhánh luôn bằng nhau ($h_{f1} = h_{f2} = E_A - E_B$) và $Q = Q_1 + Q_2$."
   },
   {
@@ -650,11 +656,11 @@ window.QUIZ_BANK = [
     stem: "Xét dòng chảy thực (có ma sát, không có bơm/tuabin) qua đoạn ống nằm ngang mở rộng dần từ mặt cắt (1) sang (2) ($D_1 < D_2$). Theo chiều dòng chảy:",
     options: [
       "Cả đường năng và đường đo áp đều luôn đi xuống.",
-      "Đường năng luôn đi xuống, còn đường đo áp có thể đi lên.",
+      "Đường năng nằm ngang, đường đo áp đi lên.",
       "Đường năng có thể đi lên, còn đường đo áp luôn đi xuống.",
-      "Đường năng nằm ngang, đường đo áp đi lên."
+      "Đường năng luôn đi xuống, còn đường đo áp có thể đi lên."
     ],
-    answer: 1,
+    answer: 3,
     explain: "Do tổn thất năng lượng $h_f > 0$ nên Đường năng luôn đi xuống. Nhưng vì ống mở rộng làm giảm vận tốc ($V_2 < V_1$), động năng chuyển thành áp năng nên Đường đo áp có thể đi lên!"
   },
   {
@@ -697,12 +703,12 @@ window.QUIZ_BANK = [
     cdr: "LO.2.1 • C6.2",
     stem: "Một kênh mặt cắt hình chữ nhật (đáy $b$, độ sâu nước $h$) có lợi nhất về mặt thủy lực khi:",
     options: [
-      "$b = h$ và $R = \\dfrac{h}{3}$",
       "$b = 2h$ và $R = \\dfrac{h}{2}$",
+      "$b = h$ và $R = \\dfrac{h}{3}$",
       "$b = \\dfrac{h}{2}$ và $R = \\dfrac{h}{2}$",
       "$b = 2h$ và $R = h$"
     ],
-    answer: 1,
+    answer: 0,
     explain: "Kênh chữ nhật ứng với hình thang có $m = 0 \\Rightarrow \\frac{b}{h} = 2(\\sqrt{1+0}-0) = 2 \\Leftrightarrow b = 2h$ và $R_{\\ln} = \\dfrac{h}{2}$."
   },
   {
@@ -715,10 +721,10 @@ window.QUIZ_BANK = [
     options: [
       "Hình chữ nhật có $b = 2h$.",
       "Hình tam giác vuông cân ($m = 1$).",
-      "Nửa hình tròn (mặt thoáng trùng với đường kính).",
-      "Hình thang cân có $m = 1/\\sqrt{3}$."
+      "Hình thang cân có $m = 1/\\sqrt{3}$.",
+      "Nửa hình tròn (mặt thoáng trùng với đường kính)."
     ],
-    answer: 2,
+    answer: 3,
     explain: "Trong các hình phẳng hở có cùng diện tích $A$, nửa hình tròn có chu vi ướt $P$ nhỏ nhất tuyệt đối nên bán kính thủy lực $R$ lớn nhất và lưu lượng $Q$ lớn nhất."
   },
   {
@@ -735,7 +741,7 @@ window.QUIZ_BANK = [
       "Đường dòng của xoáy tự do tại gốc tọa độ là các đường thẳng đi qua gốc tọa độ."
     ],
     answer: 1,
-    explain: "Hàm dòng $\\psi$ tồn tại cho mọi dòng phẳng không nén được ($\\text{div}\\,\\vec{u}=0$) và $q_{AB} = |\\psi_B - \\psi_A|$ (B đúng). Hàm thế $\\varphi$ chỉ tồn tại khi dòng không xoáy; đường thế và đường dòng vuông góc nhau."
+    explain: "Hàm dòng $\\psi$ tồn tại cho mọi dòng phẳng không nén được ($\\text{div}\\,\\vec{u}=0$) và $q_{AB} = |\\psi_B - \\psi_A|$. Hàm thế $\\varphi$ chỉ tồn tại khi dòng không xoáy; đường thế và đường dòng vuông góc nhau."
   },
   {
     id: "p-9-2",
@@ -761,12 +767,12 @@ window.QUIZ_BANK = [
     cdr: "LO.2.2 • C7.2",
     stem: "Chồng chập dòng đều $U_0$ qua trụ tròn bán kính $r_0$ với một xoáy tự do lưu số $\\Gamma$ đặt tại tâm trụ. Điều kiện để trên bề mặt trụ tròn chỉ có đúng 1 điểm dừng duy nhất là:",
     options: [
-      "$|\\Gamma| = 2\\pi r_0 U_0$",
       "$|\\Gamma| = 4\\pi r_0 U_0$",
+      "$|\\Gamma| = 2\\pi r_0 U_0$",
       "$\\Gamma = 0$",
       "$|\\Gamma| > 4\\pi r_0 U_0$"
     ],
-    answer: 1,
+    answer: 0,
     explain: "Điểm dừng thỏa $\\sin\\theta_s = \\dfrac{\\Gamma}{4\\pi r_0 U_0}$. Có đúng 1 điểm dừng trên mặt trụ khi $|\\sin\\theta_s| = 1 \\Leftrightarrow |\\Gamma| = 4\\pi r_0 U_0$."
   },
   {
@@ -779,10 +785,10 @@ window.QUIZ_BANK = [
     options: [
       "(1) chủ yếu là lực cản áp suất; (2) chủ yếu là lực cản ma sát.",
       "Cả (1) và (2) đều chủ yếu là lực cản ma sát.",
-      "(1) chủ yếu là lực cản ma sát; (2) chủ yếu là lực cản áp suất.",
-      "Cả (1) và (2) đều có lực cản bằng không ở $Re$ lớn."
+      "Cả (1) và (2) đều có lực cản bằng không ở $Re$ lớn.",
+      "(1) chủ yếu là lực cản ma sát; (2) chủ yếu là lực cản áp suất."
     ],
-    answer: 2,
+    answer: 3,
     explain: "Tấm mỏng đặt song song dòng tới không tách dòng nên chịu lực cản ma sát; khi đặt vuông góc dòng tới, vùng xoáy tách dòng phía sau rất lớn nên chịu lực cản áp suất."
   },
   {

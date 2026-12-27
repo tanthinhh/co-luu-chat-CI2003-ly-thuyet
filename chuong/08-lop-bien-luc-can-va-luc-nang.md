@@ -100,7 +100,10 @@ Xét một cánh máy bay:
 </details>
 
 ### Câu 2 (Trích Đề CHK 252 – Mã 504, Câu 4 – 0,2đ)
-Tấm phẳng được đặt nghiêng so với dòng chuyển động tới với vận tốc $U$ (mép trước cao hơn mép sau, tạo góc tấn dương). Gọi $p_1$ và $p_2$ lần lượt là áp suất (dư) tác dụng lên mặt dưới và mặt trên của tấm phẳng. Nếu $p_1$ có giá trị dương, lực nâng (hướng lên) tác dụng lên cánh trong trường hợp nào sau đây là **nhỏ nhất**:
+Tấm phẳng được đặt nghiêng so với dòng tới vận tốc $U$ như hình. Gọi $p_1$ và $p_2$ lần lượt là áp suất tác dụng lên mặt dưới và mặt trên của tấm phẳng. Nếu $p_1$ có giá trị dương, lực nâng (hướng lên) trong trường hợp nào sau đây là **nhỏ nhất**:
+
+![Hình câu 4 đề CHK 252](../assets/de/252-4.png)
+
 - **A.** $p_2 > 0$
 - **B.** Lực nâng chỉ phụ thuộc $p_1$, không phụ thuộc $p_2$
 - **C.** $p_2 = 0$
@@ -114,4 +117,32 @@ Tấm phẳng được đặt nghiêng so với dòng chuyển động tới v�
 </details>
 
 ---
-[← Chương 7: Chuyển động phẳng có thế](07-chuyen-dong-phang-co-the.md) | [🏠 Về Trang chủ Ma trận](../README.md) | [Giải chi tiết Đề thi CHK 251 & 252 →](../de-thi-va-luyen-tap/giai-chi-tiet-ly-thuyet-CHK-251-252.md)
+
+## 5. 📌 Công Thức Giải Bài Tập & Ghi Tờ A4 (Cheat Sheet Chương 8 — `1,0 điểm`)
+
+> [!IMPORTANT]
+> Chương 8 luôn có **01 câu Bài tập 1,0 điểm (`C8.3` – STT 18)**. Hãy chép đúng 3 mô hình tính toán chuẩn dưới đây vào tờ A4:
+
+1. **Dạng 8.1 — Máy bay bay ngang đều / Xe chạy đều** *(CHK 252 – Câu 12)*:
+   - Nhớ đổi vận tốc sang SI: **$V\text{ (m/s)} = \dfrac{V\text{ (km/h)}}{3,6}$**.
+   - Công thức gốc: $F_D = \dfrac{1}{2} C_D \rho V^2 A$ ; $\quad F_L = \dfrac{1}{2} C_L \rho V^2 A$ ; $\quad$ Công suất thắng lực cản: $P_D = F_D \cdot V\text{ (W)}$.
+   - **Khi máy bay khối lượng $M$ bay ngang đều:**
+     $$\begin{cases} F_L = M g = \dfrac{1}{2} C_L \rho V^2 A \\ F_{\text{đẩy}} = F_D = \dfrac{1}{2} C_D \rho V^2 A \end{cases} \implies \frac{F_L}{F_D} = \frac{C_L}{C_D}$$
+     *(Mẫu CHK 252 – Câu 12: $M = 50\,000\text{ kg},\; A = 150\text{ m}^2,\; \rho = 0,312\text{ kg/m}^3,\; V = \frac{558}{3,6} = 155\text{ m/s},\; C_L = 40 C_D \implies C_L = \frac{2 \times 50000 \times 9,81}{0,312 \times 155^2 \times 150} = 0,8725 \implies C_D = \frac{0,8725}{40} = \mathbf{0,0218 \approx 0,022}$).*
+
+2. **Dạng 8.2 — Quả bóng / Trụ tròn vừa bay vừa quay (Hiệu ứng Magnus & Tra đồ thị $C_L, C_D$)** *(CHK 251 – Câu 21)*:
+   - **Đổi tốc độ quay sang $\omega\text{ (rad/s)}$ (Bẫy quên nhân $2\pi$!):**
+     - Đề cho $n\text{ (vòng/giây)}$: **$\omega = 2\pi n$**.
+     - Đề cho $N\text{ (vòng/phút – rpm)}$: **$\omega = \dfrac{2\pi N}{60}$**.
+   - Tính tỷ số tốc độ đầu mút để tra hoành độ đồ thị: **$\dfrac{r \omega}{V_0} = \dfrac{D \omega}{2 V_0}$** $\xrightarrow{\text{tra đồ thị}}$ đọc $C_L$ và $C_D$.
+   - Diện tích đặc trưng $A$: **Khối cầu** $A = \dfrac{\pi D^2}{4}$ ; **Trụ tròn dài $L$** đặt ngang dòng $A = D \cdot L$.
+   - **Chiều của $F_L$:** Đổi gió tương đối ngược chiều vật bay $\to$ mặt nào của bóng quay **cùng chiều gió tương đối** thì $F_L$ **hướng về phía mặt đó**!
+   - *(Mẫu CHK 251 – Câu 21: bóng bàn $D = 0,03\text{ m} \Rightarrow r = 0,015\text{ m}$, bay sang phải $V_0 = 10\text{ m/s}$, quay cùng chiều KĐH $n = 425\text{ vòng/s} \implies \frac{r\omega}{V_0} = \frac{0,015 \times 2\pi \times 425}{10} \approx 4,0 \implies$ tra đồ thị $C_L = 0,5 \implies F_L = \frac{1}{2}(0,5)(1,2)(10^2)\left(\frac{\pi \cdot 0,03^2}{4}\right) = \mathbf{0,021\text{ N}}$, hướng xuống dưới!).*
+
+3. **Dạng 8.3 — Hạt cầu đường kính $D$ rơi đều / nổi đều trong lưu chất tĩnh:**
+   - Cân bằng Trọng lực – Archimedes – Lực cản:
+     $$\lvert \rho_{\text{vật}} - \rho_{\text{lỏng}} \rvert g \left(\frac{\pi D^3}{6}\right) = \frac{1}{2} C_D \rho_{\text{lỏng}} U^2 \left(\frac{\pi D^2}{4}\right) \implies U = \sqrt{\frac{4 g D \lvert \rho_{\text{vật}} - \rho_{\text{lỏng}} \rvert}{3 C_D \rho_{\text{lỏng}}}}$$
+   - Riêng khi chảy tầng **Stokes ($Re = \frac{U D}{\nu} \le 1$):** $C_D = \dfrac{24}{Re} \implies F_D = 3\pi \mu U D \implies U = \dfrac{(\rho_{\text{vật}} - \rho_{\text{lỏng}}) g D^2}{18 \mu}$.
+
+---
+[← Chương 7: Chuyển động phẳng có thế](07-chuyen-dong-phang-co-the.md) | [🏠 Về Trang chủ Ma trận](../README.md) | [Tổng hợp Cheat Sheet Công thức A4 →](09-cheat-sheet-cong-thuc-toan-A4.md)

@@ -22,7 +22,7 @@
 | **STT 15 (`C7.2`)** | Chương 7. Chuyển động phẳng có thế | **Câu 9** *(Điểm dừng dòng đều + nguồn)* | **Câu 5** *(Họ đường dòng lưỡng cực)* |
 | **STT 17 (`C8.2`)** | Chương 8. Lớp biên, Lực cản & Lực nâng | **Câu 10** *(Vận tốc & áp suất cánh bay)* | **Câu 4** *(Áp suất mặt trên tấm nghiêng)* |
 
-> **Nhận xét cực kỳ quan trọng:** Nhìn bảng trên bạn sẽ thấy **đề thi ra khớp 100% với 10 dòng Mức 2 của bảng Ma trận**! Chỉ cần nắm vững đúng 10 mảng này là cầm chắc trọn vẹn **2,0 / 2,0 điểm** phần Lý thuyết!
+> **Nhận xét:** hai đề bám sát 10 dòng Mức 2 của ma trận nhưng không khớp tuyệt đối: CHK 251 có 2 câu `C5.2.1` và không có `C5.2.2`, CHK 252 thì ngược lại; CHK 251 còn có câu mặt cong `C2.2.2` không nằm trong ô cuối kỳ. Vì vậy ôn Chương 5 phải ôn cả hai phần.
 
 ---
 
@@ -168,14 +168,17 @@
 ---
 
 ### Câu 1 (0,2đ) — `[Chương 4 | C4.2.1]` Phân bố áp suất vuông góc các đường dòng thẳng song song
-**Đề bài:** Cho các điểm $A, B, C, D$ trên họ đường dòng thẳng song song nằm ngang (trong đó $A$ và $B$ cùng nằm trên một đường thẳng đứng vuông góc với các đường dòng; $C$ và $D$ nằm trên các đường dòng khác ở hạ lưu). Giả sử lưu chất lý tưởng. Lựa chọn câu đúng:
+**Đề bài:** Cho các điểm $A, B, C, D$ và các đường dòng của một dòng chảy như hình bên. Giả sử lưu chất lý tưởng. Lựa chọn câu đúng:
+
+![Hình câu 1 đề CHK 252](../assets/de/252-1.png)
+
 - **A.** $z_A + \dfrac{p_A}{\gamma} = z_B + \dfrac{p_B}{\gamma}$
 - **B.** $z_A + \dfrac{p_A}{\gamma} + \dfrac{u_A^2}{2g} = z_C + \dfrac{p_C}{\gamma} + \dfrac{u_C^2}{2g}$
 - **C.** $z_A + \dfrac{p_A}{\gamma} = z_C + \dfrac{p_C}{\gamma}$
 - **D.** $z_A + \dfrac{p_A}{\gamma} + \dfrac{u_A^2}{2g} = z_D + \dfrac{p_D}{\gamma} + \dfrac{u_D^2}{2g}$
 
 **Đáp án chính thức: A**
-- **Phân tích chi tiết:** Chiếu phương trình Euler lên phương pháp tuyến $n$ vuông góc với các đường dòng thẳng song song ($R = \infty \implies a_n = \frac{u^2}{R} = 0$), ta luôn thu được quy luật phân bố áp suất thủy tĩnh trên mặt cắt vuông góc $AB$: $z_A + \frac{p_A}{\gamma} = z_B + \frac{p_B}{\gamma}$ (**A ĐÚNG**). Còn B và D sai vì hai điểm không nằm trên cùng một đường dòng (và đề cũng không cho giả thiết chuyển động ổn định, không nén được!).
+- **Phân tích chi tiết:** $AB$ vuông góc với các đường dòng thẳng song song nên áp suất trên đó phân bố theo thủy tĩnh (A đúng). B, D sai: $A$ khác đường dòng với $C$ và $D$ nên không viết Bernoulli được. C: $A$ và $C$ khác cả mặt cắt lẫn đường dòng; nó chỉ đúng khi có thêm giả thiết ổn định và không nén được, mà đề không cho.
 
 ---
 
@@ -189,16 +192,22 @@
 ---
 
 ### Câu 3 (0,2đ) — `[Chương 2 | C2.2.1]` Mực chất lỏng trong ống đo áp của bình 2 chất lỏng tĩnh
-**Đề bài:** Bình hở chứa 2 chất lỏng không trộn lẫn ở trạng thái tĩnh (lớp nhẹ $\gamma_1$ ở trên dày $h_1$, lớp nặng $\gamma_2 > \gamma_1$ ở dưới). Đầu các ống áp kế đều hở (1 ống cắm lớp trên, 1 ống cắm lớp dưới). Ba hình vẽ lần lượt cho ống cắm lớp dưới: (Hình 1) cao hơn mặt thoáng; (Hình 2) bằng mặt thoáng; (Hình 3) thấp hơn mặt phân cách. Hỏi hình nào đúng?
+**Đề bài:** Bình chứa 2 chất lỏng ở trạng thái tĩnh như hình vẽ. Đầu các ống đều hở. Mực chất lỏng trong các ống áp kế của hình nào được vẽ đúng?
+
+![Hình câu 3 đề CHK 252](../assets/de/252-3.png)
+
 - **A.** Hình 3 &emsp; **B.** Hình 2 &emsp; **C.** Hình 1 &emsp; **D.** Cả 3 đều sai
 
 **Đáp án chính thức: D (Cả 3 đều sai)**
-- **Phân tích chi tiết:** Áp suất dư tại mặt phân cách là $p_d = \gamma_1 h_1 > 0$. Ống cắm vào lớp dưới chứa chất lỏng nặng $\gamma_2$ sẽ dâng lên tính từ mặt phân cách một đoạn $H_2 = \frac{\gamma_1}{\gamma_2}h_1$. Vì $0 < \frac{\gamma_1}{\gamma_2} < 1 \implies 0 < H_2 < h_1$: mực chất lỏng trong ống dưới phải **cao hơn mặt phân cách** nhưng **thấp hơn mặt thoáng bình**. Không có hình nào vẽ đúng $\implies$ **D ĐÚNG**.
+- **Phân tích chi tiết:** Hai ống bên đều nối vào chất lỏng nặng ở dưới nên mực trong hai ống phải bằng nhau (loại Hình 1, Hình 3). Tính từ mặt phân cách, cột chất lỏng nặng cao $H_2 = \frac{\gamma_1}{\gamma_2}h_1 < h_1$ nên phải thấp hơn mặt thoáng chất lỏng nhẹ ở cổ bình (loại Hình 2 vì vẽ cao hơn). Chọn D.
 
 ---
 
 ### Câu 4 (0,2đ) — `[Chương 8 | C8.2]` Áp suất trên tấm phẳng nghiêng và Lực nâng nhỏ nhất
-**Đề bài:** Tấm phẳng đặt nghiêng đón dòng vận tốc $U$. Gọi $p_1$ và $p_2$ lần lượt là áp suất (dư) tác dụng lên mặt dưới và mặt trên của tấm phẳng. Nếu $p_1 > 0$, lực nâng (hướng lên) tác dụng lên cánh trong trường hợp nào sau đây là **nhỏ nhất**:
+**Đề bài:** Tấm phẳng đặt nghiêng so với dòng tới vận tốc $U$ như hình. $p_1$, $p_2$ là áp suất lên mặt dưới và mặt trên. Nếu $p_1 > 0$, lực nâng (hướng lên) **nhỏ nhất** khi:
+
+![Hình câu 4 đề CHK 252](../assets/de/252-4.png)
+
 - **A.** $p_2 > 0$ &emsp; **B.** lực nâng chỉ phụ thuộc $p_1$, không phụ thuộc $p_2$ &emsp; **C.** $p_2 = 0$ &emsp; **D.** $p_2 < 0$
 
 **Đáp án chính thức: A**
@@ -219,7 +228,10 @@
 ---
 
 ### Câu 6 (0,2đ) — `[Chương 5 | C5.2.2]` Hệ thống 3 bồn chứa
-**Đề bài:** Hệ thống 3 bồn chứa có cao độ mặt thoáng $z_2 > z_1 > z_3$ (bồn 2 cao nhất, bồn 1 ở giữa, bồn 3 thấp nhất), bỏ qua tổn thất cục bộ, tại nút $J$ gắn ống thông khí trời quan sát mực nước $E_J$. Chọn câu đúng nhất:
+**Đề bài:** Hệ thống 3 bồn chứa như hình, tổn thất cục bộ không đáng kể. Tại $J$ gắn ống thông khí trời để quan sát mực nước $E_J$. Chọn câu đúng nhất:
+
+![Hình câu 6 đề CHK 252](../assets/de/252-6.png)
+
 - **A.** Nước có thể chảy từ bồn 3 vào $J$.
 - **B.** Nước luôn chảy từ $J$ vào bồn 2 và 3.
 - **C.** Nước luôn chảy từ $J$ vào bồn 2.
@@ -231,7 +243,10 @@
 ---
 
 ### Câu 7 (0,2đ) — `[Chương 5 | C5.2.2]` Đọc hình Đường năng & Đường cột nước đo áp
-**Đề bài:** Dòng chảy ổn định lưu chất không nén được trong ống nằm ngang có đường năng nằm ngang. Đường cột nước đo áp tại $B$ nhô cao sát đường năng nhất, còn tại $A$ và $C$ nằm thấp hơn tại $B$. Chọn phát biểu đúng:
+**Đề bài:** Dòng ổn định, không nén được trong ống nằm ngang, đường năng nằm ngang như hình, $V$ là vận tốc trung bình. Chọn phát biểu đúng:
+
+![Hình câu 7 đề CHK 252](../assets/de/252-7.png)
+
 - **A.** $V_B < V_C$ &emsp; **B.** $V_B > V_C$ &emsp; **C.** $V_A = V_B$ &emsp; **D.** $V_A < V_B$
 
 **Đáp án chính thức: A**
@@ -252,11 +267,14 @@
 ---
 
 ### Câu 9 (0,2đ) — `[Chương 4 | C4.2.2]` So sánh hệ số hiệu chỉnh động lượng $\alpha_0$
-**Đề bài:** So sánh hệ số hiệu chỉnh động lượng $\alpha_0$ của 3 biểu đồ phân bố vận tốc trên hình: (1) Phân bố đều phẳng; (2) Phân bố nhọn dạng parabol chảy tầng; (3) Phân bố cong tù chảy rối:
+**Đề bài:** So sánh hệ số hiệu chỉnh động lượng $\alpha_0$ của ba phân bố vận tốc trên hình:
+
+![Hình câu 9 đề CHK 252](../assets/de/252-9.png)
+
 - **A.** $\alpha_{0,1} > \alpha_{0,2}$ &emsp; **B.** $\alpha_{0,2} > \alpha_{0,3}$ &emsp; **C.** $\alpha_{0,1} > \alpha_{0,3}$ &emsp; **D.** $\alpha_{0,3} > \alpha_{0,2}$
 
 **Đáp án chính thức: B**
-- **Phân tích chi tiết:** Biểu đồ càng không đều (nhọn) thì $\alpha_0$ càng lớn: $\alpha_{0,1} = 1,0$ (đều) $< \alpha_{0,3} \approx 1,03$ (chảy rối) $< \alpha_{0,2} \approx 1,33$ (chảy tầng) $\implies \alpha_{0,2} > \alpha_{0,3}$ (**B ĐÚNG**).
+- **Phân tích chi tiết:** Càng không đều thì $\alpha_0$ càng lớn. (1) đều: $\alpha_0 = 1$. (2) dạng tam giác, $u$ tăng bậc nhất từ khoảng 0: $\alpha_0 \approx \frac{4}{3}$. (3) đầy đặn: chỉ lớn hơn 1 một chút. Vậy $\alpha_{0,2} > \alpha_{0,3} > \alpha_{0,1}$ (B đúng).
 
 ---
 

@@ -2,14 +2,14 @@
 
 > 🌐 **Trang Web Ôn Tập & Thi Thử Trắc Nghiệm Trực Tuyến (GitHub Pages):** [**https://tanthinhh.github.io/co-luu-chat-CI2003-ly-thuyet/**](https://tanthinhh.github.io/co-luu-chat-CI2003-ly-thuyet/)
 >
-> Bộ tài liệu ôn thi **Lý thuyết Cuối kỳ môn Cơ Lưu Chất (`CI2003`)** được biên soạn bám sát **100% Ma trận Chuẩn đầu ra (CĐR)** của Khoa Kỹ thuật Xây dựng – Trường ĐH Bách Khoa – ĐHQG-HCM, kết hợp slide bài giảng ôn tập và phân tích thực chiến từ đề thi công bố **CHK 251** & **CHK 252**.
+> Bộ tài liệu ôn thi **Lý thuyết Cuối kỳ môn Cơ Lưu Chất (`CI2003`)** được biên soạn bám sát **Ma trận Chuẩn đầu ra (CĐR)** của Khoa Kỹ thuật Xây dựng – Trường ĐH Bách Khoa – ĐHQG-HCM, kết hợp slide bài giảng ôn tập và phân tích thực chiến từ đề thi công bố **CHK 251** & **CHK 252**.
 
 ---
 
 ## 1. Cấu trúc Đề thi Cuối kỳ CI2003
 
 - **Thời lượng:** 90 phút.
-- **Tài liệu được phép mang vào phòng thi:** **01 tờ giấy A4** (kèm các phụ lục tra cứu cần thiết nếu đề cho phép).
+- **Tài liệu được phép mang vào phòng thi:** **01 tờ giấy A4** (đề CHK 251 cho thêm phụ lục tra cứu, đề CHK 252 chỉ ghi 1 tờ A4).
 - **Tổng số câu chấm điểm:** **18 câu = 10,0 điểm**, chia làm 2 phần rõ rệt:
   - **Phần 1 – Câu hỏi Lý thuyết (Mức 2):** **10 câu × 0,20 điểm = 2,00 điểm** *(chiếm 55,6% tổng số câu của đề, **không bị trừ điểm khi làm sai** — đây là phần "ăn chắc điểm" và gỡ thời gian cho bài toán!)*.
   - **Phần 2 – Câu hỏi Tính toán (Mức 3):** **8 câu × 1,00 điểm = 8,00 điểm** *(chiếm 44,4% số câu; lưu ý ở một số học kỳ như CHK 251 có cặp câu tự chọn và làm sai câu 1,0 điểm có thể bị trừ 0,2 điểm/câu — đọc kỹ ghi chú đầu đề!)*.
@@ -38,12 +38,18 @@ Bảng dưới đây đối chiếu trực tiếp **10 câu Lý thuyết (Mức 
 
 ---
 
-## 3. Kho Đề thi thật & Ngân hàng Trắc nghiệm Tự luyện
+## 3. Cheat Sheet Công Thức Toán A4, Đề Thi Thật & Ngân Hàng Tự Luyện
 
-1. [**Giải chi tiết 20 câu Lý thuyết Đề thi CHK 251 (Mã 5912) & CHK 252 (Mã 504)**](de-thi-va-luyen-tap/giai-chi-tiet-ly-thuyet-CHK-251-252.md)
-   - Giải thích cặn kẽ **tại sao đáp án đó đúng** và **tại sao 3 phương án còn lại sai** (rất nhiều câu bẫy chọn *"Cả 3 đều sai"*!).
-2. [**Ngân hàng 30 câu Trắc nghiệm Lý thuyết Dự đoán (Có nút bấm ẩn/hiện đáp án)**](de-thi-va-luyen-tap/ngan-hang-30-cau-trac-nghiem-tu-luyen.md)
-   - Thiết kế chuẩn theo 10 ô CĐR Mức 2 (3 câu / ô CĐR), tích hợp thẻ `<details>` của GitHub để bạn tự chọn đáp án trước rồi bấm mở xem lời giải.
+1. [**📌 Tổng Hợp Công Thức Giải Toán 8 Chương (Bản đọc & chép Cheat Sheet A4)**](chuong/09-cheat-sheet-cong-thuc-toan-A4.md)
+   - Cô đọng toàn bộ công thức giải nhanh 8 câu Bài tập tính toán 1,0 điểm + hằng số đổi đơn vị *(ngoài ra ở cuối mỗi chương 1 → 8 đều có mục `📌 Công Thức Giải Bài Tập & Ghi Tờ A4` kèm bài mẫu đề thật)*.
+2. [**Cheatsheet 1 tờ A4 (Bản dàn trang 2 mặt in PDF / tích ô đã chép)**](cheatsheet.html)
+   - Mặt 1: Chương 1–4. Mặt 2: Chương 5–8. Có ô tích để đánh dấu phần đã chép, bấm In để ra đúng 2 trang A4.
+3. [**Giải 19 bài toán (1,0đ/câu) của CHK 251 & CHK 252**](de-thi-va-luyen-tap/giai-bai-toan-CHK-251-252.md)
+   - Phần này chiếm **8/10 điểm**. Mỗi bài có hình gốc cắt từ đề, công thức cần dùng và thay số khớp đáp án công bố.
+4. [**Giải chi tiết 20 câu Lý thuyết Đề thi CHK 251 (Mã 5912) & CHK 252 (Mã 504)**](de-thi-va-luyen-tap/giai-chi-tiet-ly-thuyet-CHK-251-252.md)
+   - Giải thích cặn kẽ **tại sao đáp án đó đúng** và **tại sao 3 phương án còn lại sai** (có hình gốc của đề).
+5. [**Ngân hàng 30 câu Trắc nghiệm Lý thuyết Dự đoán (Có nút bấm ẩn/hiện đáp án)**](de-thi-va-luyen-tap/ngan-hang-30-cau-trac-nghiem-tu-luyen.md)
+   - Thiết kế chuẩn theo 10 ô CĐR Mức 2 (3 câu / ô CĐR), tích hợp thẻ `<details>` để tự chọn đáp án trước rồi bấm mở xem lời giải.
 
 ---
 
@@ -52,7 +58,7 @@ Bảng dưới đây đối chiếu trực tiếp **10 câu Lý thuyết (Mức 
 > [!WARNING]
 > Trước khi vào phòng thi, hãy đọc kỹ 10 bẫy dưới đây — chỉ riêng 10 ý này đã giải quyết trực tiếp hơn một nửa số câu lý thuyết của đề CHK 251 và CHK 252!
 
-1. **Bẫy "Cả 3 câu đều sai" xuất hiện rất thường xuyên!** (Đề 251 Câu 3, Đề 252 Câu 3): Đừng ngại khoanh *Cả 3 đều sai* khi đã kiểm tra chắc chắn từng mệnh đề.
+1. **"Cả 3 câu đều sai" có thể là đáp án đúng** (2/20 câu: Đề 251 Câu 3, Đề 252 Câu 3): cứ khoanh *Cả 3 đều sai* khi đã kiểm tra chắc chắn từng mệnh đề.
 2. **Ống đo áp cắm vào bình 2 lớp chất lỏng tĩnh ($\gamma_1 < \gamma_2$):** Ống hở cắm vào lớp chất lỏng nặng ở dưới ($\gamma_2$) có mực chất lỏng **thấp hơn mặt thoáng bình**, nhưng **cao hơn mặt phân cách** một đoạn $\frac{\gamma_1}{\gamma_2}h_1$.
 3. **Phương trình liên tục:**
    - **Không nén được** ($\rho = \text{const}$, dù ổn định hay không ổn định): $\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z} = 0$.
@@ -77,5 +83,5 @@ flowchart LR
     A["Bước 1 (30p): Đọc Top 10 Bẫy\n& Ma trận trên README"] --> B["Bước 2 (90p): Đọc Chương 1 -> 4\n(LO.1.1, LO.1.2, LO.1.3 = 5 câu)"]
     B --> C["Bước 3 (90p): Đọc Chương 5 -> 8\n(LO.2.1, LO.2.2 = 5 câu)"]
     C --> D["Bước 4 (45p): Xem Giải chi tiết\n20 câu Đề CHK 251 & 252"]
-    D --> E["Bước 5 (45p): Làm 30 câu Tự luyện\n& ghi tóm tắt vào tờ A4"]
+    D --> E["Bước 5 (45p): Làm 30 câu Tự luyện\n& chép cheatsheet vào tờ A4"]
 ```

@@ -589,9 +589,10 @@ body {
 }
 
 /* KaTeX Display Math Scroll Safety */
-.math-block {
+.markdown-body .katex-display {
   overflow-x: auto;
-  padding: 8px 4px;
+  overflow-y: hidden;
+  padding: 6px 4px;
   margin: 10px 0;
 }
 
@@ -951,4 +952,28 @@ body {
     width: 100%;
     text-align: left;
   }
+}
+
+/* Hình trong đề, chế độ thi thật, link cheatsheet */
+.mode-link { text-decoration: none; }
+.sidebar-cheat { text-decoration: none; margin: 0 0 4px; }
+.q-img {
+  display: block;
+  max-width: 100%;
+  max-height: 260px;
+  margin-top: 12px;
+  background: #ffffff;
+}
+.markdown-body img[src*="assets/de/"] { max-height: 280px; background: #ffffff; padding: 6px; }
+.exam-toggle { font-size: 13.5px; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; cursor: pointer; }
+.exam-toggle input { width: 18px; height: 18px; }
+.q-opt-btn.picked { background: var(--hydro-blue-soft); border-color: var(--hydro-blue); }
+.q-opt-btn.picked .q-opt-letter { background: var(--hydro-blue); color: #ffffff; }
+.btn-submit { padding: 13px 18px; font-size: 15px; }
+@media (max-width: 760px) {
+  .markdown-body table.cols-many { width: 980px; }
+  .markdown-body table.cols-mid { min-width: 620px; }
+}
+@media (max-width: 560px) {
+  .brand-title { display: none; }
 }

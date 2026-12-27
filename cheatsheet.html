@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cheatsheet A4 Cơ Lưu Chất CI2003</title>
+<meta name="description" content="Công thức Cơ lưu chất CI2003 gói gọn trong 1 tờ A4 hai mặt, bám đề CHK 251 và CHK 252.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<style>
+:root{--ink:#0d2137;--blue:#075985;--line:#b6cadc;--red:#b91c1c;--soft:#edf3f8}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f8fb;color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:15px;line-height:1.55}
+.bar{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;display:flex;align-items:center;gap:8px 14px;padding:10px 14px;flex-wrap:wrap}
+.bar a{color:#bae6fd;text-decoration:none;font-weight:600}
+.bar button{font:inherit;font-weight:600;font-size:14px;background:#fff;color:var(--ink);border:0;border-radius:6px;padding:7px 12px;cursor:pointer}
+.bar span{font-size:13.5px;margin-left:auto}
+.page{max-width:1060px;margin:18px auto;background:#fff;border:1px solid var(--line);padding:18px}
+.page>header{display:flex;justify-content:space-between;border-bottom:2px solid var(--ink);margin-bottom:10px;font-weight:700}
+.cols{columns:2;column-gap:22px}
+section{break-inside:avoid;margin:0 0 12px}
+h2{font-size:1.02em;margin:0 0 4px;color:#fff;background:var(--blue);padding:2px 8px;display:flex;gap:8px;align-items:center}
+h2 input{width:17px;height:17px;margin:0 0 0 auto;flex:none}
+section.done{opacity:.38}
+p,ul{margin:0 0 3px}ul{padding-left:1.35em}li{margin:0 0 2px}
+em{font-style:normal;color:var(--red);font-weight:600}
+i.t{font-style:normal;font-size:.8em;color:var(--blue);background:var(--soft);padding:0 4px;border-radius:3px;white-space:nowrap}
+table{border-collapse:collapse;width:100%;margin:3px 0 4px}td,th{border:1px solid var(--line);padding:2px 5px;text-align:left;font-weight:400}th{background:var(--soft);font-weight:600}
+.fig{display:flex;gap:10px;align-items:center}.fig svg{flex:none}.fig>div{min-width:0}
+svg{stroke:var(--ink);fill:none;stroke-width:1.3}svg text{font:10px sans-serif;fill:var(--ink);stroke:none}
+svg .b{stroke:#0369a1}svg .r{stroke:var(--red)}
+.katex{font-size:1.04em}
+@media screen and (max-width:760px){.cols{columns:1}.page{margin:10px 6px;padding:12px}.katex{white-space:normal}.tw{overflow-x:auto}td .katex,th .katex{white-space:nowrap}}
+@page{size:A4 portrait;margin:7mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{background:#fff;font-size:8.8pt;line-height:1.38}.bar,h2 input{display:none}
+ .page{max-width:none;margin:0;border:0;padding:0;height:282mm;overflow:hidden;break-after:page}.page:last-of-type{break-after:auto}
+ .page>header{margin-bottom:4px}.cols{column-gap:5mm;height:275mm;column-fill:auto}
+ section{margin-bottom:4.5px}section.done{opacity:1}h2{margin-bottom:2px;padding:1px 5px}p,ul{margin-bottom:1px}li{margin-bottom:1px}td,th{padding:1px 3px}td .katex{white-space:nowrap}.katex{font-size:1.02em}
+}
+</style>
+</head>
+<body>
+<div class="bar"><a href="./">← Trang ôn tập</a><button type="button" onclick="window.print()">In / Lưu PDF (2 trang A4)</button><span id="prog"></span></div>
+
+<div class="page"><header><span>MẶT 1 – Chương 1 đến 4</span><span>CI2003</span></header><div class="cols">
+
+<section><h2>Hằng số, đổi đơn vị</h2>
+<p>$\rho_n=1000$; $\gamma_n=9810$; $\delta_{Hg}=13{,}6$; $\rho_{kk}=1{,}228$; $g=9{,}81$</p>
+<p>1 at $=9{,}81\cdot10^4$ Pa $=10$ mH₂O $=735$ mmHg; 1 atm $=101325$ Pa</p>
+<p>km/h ÷ 3,6 = m/s; l/s ÷ 1000 = m³/s; $\omega=2\pi n$ ($n$ vòng/s); 1 P = 0,1 Pa·s; 1 St = $10^{-4}$ m²/s</p>
+</section>
+
+<section><h2>C1. Tính chất &amp; Khe hẹp nhớt</h2>
+<p>$\gamma=\rho g$; $\delta=\rho/\rho_n$; $\nu=\mu/\rho$; $\tau=\mu\frac{du}{dy}$; $F_{ms}=\tau A=\mu\frac UeA$ (khe mỏng $e$); ổ trục quay: $M=\frac{2\pi\mu\omega R^3L}e$</p>
+<ul><li>$\mu$ phụ thuộc <em>loại lưu chất và nhiệt độ</em>: $T\uparrow$ thì lỏng $\mu\downarrow$, khí $\mu\uparrow$. $\tau$ không phụ thuộc $\rho$ <i class="t">252-8</i></li>
+<li>$K=-V_0\frac{dp}{dV}=\rho\frac{dp}{d\rho}$; $\beta_p=\frac1K$; $\Delta p=-K\frac{\Delta V}{V_0}=K\frac{\Delta\rho}{\rho_0}$; $K_n=2{,}2\cdot10^9$ Pa</li>
+<li>Khí: $p=\rho RT$; đẳng nhiệt $pV$ = const ($p$ tuyệt đối, $T$ Kelvin, $R_{kk}=287$)</li>
+<li>Mao dẫn $h=\frac{4\sigma\cos\theta}{\gamma d}$: nước <em>dâng, lõm</em>; Hg <em>hạ, lồi</em>; $d$ nhỏ thì $|h|$ lớn <i class="t">251-1</i></li></ul></section>
+
+<section><h2>C2. Áp suất thủy tĩnh</h2>
+<p>$z+\frac p\gamma$ = const; $p_B=p_A+\gamma h_{AB}$; $p_{dư}=p_{tđ}-p_a$; $p_{ck}=p_a-p_{tđ}$</p>
+<ul><li>Đi theo ống: <em>xuống $+\gamma h$, lên $-\gamma h$</em>; ngang trong cùng chất lỏng thì $p$ bằng nhau <i class="t">252-15</i></li>
+<li>Áp kế chữ U (chất đo $\gamma_2$, dòng $\gamma_1$): $\left(z_A+\frac{p_A}{\gamma_1}\right)-\left(z_B+\frac{p_B}{\gamma_1}\right)=\frac{\gamma_2-\gamma_1}{\gamma_1}h$. Hg–nước: $12{,}6h$ <i class="t">251-14</i></li>
+<li>2 lớp lỏng, ống nối lớp dưới: cao hơn mặt phân cách $\frac{\gamma_1}{\gamma_2}h_1$, <em>thấp hơn mặt thoáng</em>; các ống cùng nối một chất thì ngang nhau <i class="t">252-3</i></li>
+<li>Khí đẳng nhiệt: $p=p_0e^{-g(z-z_0)/RT}$</li></ul></section>
+
+<section><h2>C2. Áp lực thành phẳng</h2>
+<p>$F=p_CA=\gamma h_CA$; $y_D=y_C+\frac{I_C}{y_CA}$; $h_D=h_C+\frac{I_C\sin^2\alpha}{h_CA}$</p>
+<ul><li>$D$ luôn thấp hơn $C$ (trừ tấm nằm ngang). Mặt thoáng có $p_0$ dư: cộng thêm cột $p_0/\gamma$ vào $h_C$</li>
+<li>Vành khăn: $F=(p_M-\gamma\frac D2)\frac\pi4(D^2-d^2)$, $M$ ở đáy ống <i class="t">251-11</i></li></ul>
+<div class="tw"><table><tr><th>Hình</th><th>$A$</th><th>$C$ cách đáy</th><th>$I_C$ (quanh $C$)</th></tr>
+<tr><td>Chữ nhật</td><td>$bh$</td><td>$h/2$</td><td>$bh^3/12$</td></tr>
+<tr><td>Tam giác</td><td>$bh/2$</td><td>$h/3$</td><td>$bh^3/36$</td></tr>
+<tr><td>Tròn</td><td>$\pi d^2/4$</td><td>$d/2$</td><td>$\pi d^4/64$</td></tr>
+<tr><td>Nửa tròn</td><td>$\pi r^2/2$</td><td>$4r/3\pi$</td><td>$0{,}1098r^4$</td></tr>
+<tr><td>Thang (đáy dưới $b$, trên $c$)</td><td>$\frac{(b+c)h}2$</td><td>$\frac{h(b+2c)}{3(b+c)}$</td><td>$\frac{(b^2+4bc+c^2)h^3}{36(b+c)}$</td></tr></table></div></section>
+
+<section><h2>C2. Mặt cong, Archimedes</h2>
+<div class="fig"><svg width="96" height="62" viewBox="0 0 96 62"><path class="b" d="M4 10H92"/><path d="M8 10A40 40 0 0 0 88 10" stroke-width="2.4"/><path d="M28 10A20 20 0 0 0 68 10"/><path class="r" d="M48 34V48M45 44l3 5 3-5"/><text x="51" y="40">Fz</text></svg>
+<div><p>$F_x=\gamma h_{Cx}A_x$; $F_y=\gamma h_{Cy}A_y$ ($A_x$: hình chiếu <em>vuông góc trục $x$</em>) <i class="t">251-2</i></p>
+<p>$F_z=\gamma W$; $W$: từ mặt cong lên <em>mặt thoáng</em> (kể cả phần không có nước) <i class="t">251-12</i></p></div></div>
+<p>$F=\sqrt{F_x^2+F_y^2+F_z^2}$; $\tan\theta=F_z/F_x$. Nước trên mặt cong: $F_z\downarrow$, dưới: $F_z\uparrow$</p>
+<p>Trụ dài $L$: nửa tròn $W=\frac{\pi R^2}2L$, ¼ tròn $\frac{\pi R^2}4L$</p>
+<p>$F_A=\gamma V_c$. Nổi ổn định: $M$ cao hơn $G$, $BM=I_0/V_c$. Chìm ổn định: $G$ thấp hơn $B$</p></section>
+
+<section><h2>C3. Động học</h2>
+<ul><li>Cho $\vec u(x,y,z,t)$ là <em>Euler</em>; theo $x_0,t$ là Lagrange. Không có $t$: <em>ổn định</em> <i class="t">251-3</i></li>
+<li>Đường dòng $\frac{dx}{u_x}=\frac{dy}{u_y}=\frac{dz}{u_z}$; gia tốc $a_x=\frac{\partial u_x}{\partial t}+u_x\frac{\partial u_x}{\partial x}+u_y\frac{\partial u_x}{\partial y}+u_z\frac{\partial u_x}{\partial z}$</li>
+<li>Quay: $\omega_z=\frac12\left(\frac{\partial u_y}{\partial x}-\frac{\partial u_x}{\partial y}\right)$; $=0$ là chuyển động thế</li>
+<li>Biến dạng: $\varepsilon_{xx}=\frac{\partial u_x}{\partial x}$; $\varepsilon_{xy}=\frac12\left(\frac{\partial u_y}{\partial x}+\frac{\partial u_x}{\partial y}\right)$</li>
+<li>$Q=\int u\,dA=VA$; $R=A/P$; ống tròn đầy $R=D/4$</li></ul>
+<p><b>Liên tục:</b> tổng quát $\frac{\partial\rho}{\partial t}+\text{div}(\rho\vec u)=0$</p>
+<ul><li>Nén được, ổn định: $\frac{\partial(\rho u)}{\partial x}+\frac{\partial(\rho v)}{\partial y}=0$ <i class="t">252-2</i></li>
+<li>Không nén được (cả ổn định lẫn không): $\frac{\partial u}{\partial x}+\frac{\partial v}{\partial y}+\frac{\partial w}{\partial z}=0$</li>
+<li>Toàn dòng: $\rho_1V_1A_1=\rho_2V_2A_2$; $\rho$ const: $V_1A_1=V_2A_2$; nút: $\sum Q_{đến}=\sum Q_{đi}$</li></ul></section>
+
+<section><h2>C4. Năng lượng (Bernoulli)</h2>
+<p>$H_B+z_1+\frac{p_1}\gamma+\frac{\alpha_1V_1^2}{2g}=H_T+z_2+\frac{p_2}\gamma+\frac{\alpha_2V_2^2}{2g}+h_f$</p>
+<ul><li>Lý tưởng: bỏ $H_B,H_T,h_f$. Điều kiện: lý tưởng, không nén, ổn định, chỉ trọng lực, <em>cùng đường dòng</em></li>
+<li>Vật chạy đều: <em>gắn hệ quy chiếu vào vật</em> <i class="t">251-4</i></li>
+<li>Đường dòng thẳng song song: trên mặt cắt vuông góc, $z+\frac p\gamma$ = const dù $u$ khác nhau <i class="t">252-1</i>. Đường dòng cong: $p$ phía ngoài lớn hơn</li>
+<li>Bơm: $N=\gamma QH_B$; $\eta=\frac{\gamma QH_B}{N_{trục}}$; bể → bể: $H_B=H+h_f$</li>
+<li>Bơm + áp kế Hg: $H_B=12{,}6h+\frac{V_2^2-V_1^2}{2g}+h_f$ <i class="t">251-14</i></li>
+<li>Bơm + van, cùng $D$: $\frac{p_2-p_1}\gamma=H_B-\xi\frac{V^2}{2g}$ <i class="t">252-18</i></li>
+<li>Gió: $p_2=p_1+\frac\rho2(V_1^2-V_2^2)$ <i class="t">251-13</i>. Pitot: $u=\sqrt{2g\Delta h}$; Venturi: $Q=\frac{A_1A_2}{\sqrt{A_1^2-A_2^2}}\sqrt{2g\Delta H}$</li>
+<li>Vòi dưới piston: $V=\sqrt{2g\left(H+\frac{p}{\gamma}\right)}$, $p=\frac{Mg}{A_{piston}}$, $Q=C_dVA_{vòi}$ <i class="t">252-16</i></li></ul></section>
+
+<section><h2>C4. Động lượng</h2>
+<p>$\sum\vec F=\rho Q(\alpha_{02}\vec V_2-\alpha_{01}\vec V_1)$: ra trừ vào. $\rho Q\alpha_{01}\vec V_1$: <em>động lượng đi vào trong 1 đơn vị thời gian</em> <i class="t">251-5</i></p>
+<ul><li>Bước: vẽ thể tích kiểm soát, chọn trục, đặt $p_1A_1$, $p_2A_2$ (<em>áp suất dư, hướng vào</em>), $G$, $R$; chiếu; lực lên ống $=-R$. Thiếu $V$ hay $p$ thì dùng liên tục, năng lượng</li></ul>
+<div class="fig"><svg width="92" height="62" viewBox="0 0 92 62"><path d="M4 58H52A24 24 0 0 0 52 6H34M4 42H50A9 9 0 0 0 50 18H34M34 6L22 9V15L34 18"/><path class="b" d="M6 50H24M20 47l5 3-5 3M20 12H6M10 9l-5 3 5 3"/><path class="r" d="M60 32H86M81 28l6 4-6 4"/><text x="80" y="22">F</text></svg>
+<div><ul><li>Cong 180° ra khí trời: $F=p_1A_1+\rho Q(V_1+V_2)$, theo chiều dòng vào <i class="t">252-13</i></li>
+<li>Chữ S, cùng $D$, cùng hướng: $F=(p_1-p_2)A$ <i class="t">251-15</i></li>
+<li>Tia đập vuông góc tấm: $F=\rho AV^2$</li></ul></div></div>
+<p>$\alpha_0=\frac{\int u^2dA}{V^2A}$; $\alpha=\frac{\int u^3dA}{V^3A}$; <em>càng không đều càng lớn</em> <i class="t">252-9</i>. Đều: 1. Tầng ống tròn: $\alpha=2$, $\alpha_0=\frac43$. Rối: $\alpha\approx1{,}05$–$1{,}1$; $\alpha_0\approx1{,}02$–$1{,}05$. Tam giác phẳng: $\alpha_0=\frac43$</p></section>
+</div></div>
+
+<div class="page"><header><span>MẶT 2 – Chương 5 đến 8</span><span>CI2003</span></header><div class="cols">
+
+<section><h2>C5. Tổn thất</h2>
+<p>$h_f=h_d+\sum h_c$; $h_d=\lambda\frac LD\frac{V^2}{2g}=SQ^2=\frac{Q^2}{K^2}L$ ($S=\frac{8\lambda L}{\pi^2gD^5}\approx0{,}0826\frac{\lambda L}{D^5}$; $K\approx\frac{0{,}3117}nD^{8/3}$); $h_c=\xi\frac{V^2}{2g}$</p>
+<p>$Re=\frac{VD}\nu=\frac{4VR}{\nu}$. Tầng $<2320$, rối $>4000$</p>
+<p>$\tau=\gamma RJ$; trong ống $\tau=\gamma J\frac r2$: <em>bậc nhất theo $r$</em>, tâm 0, thành max (cả tầng và rối)</p>
+<div class="tw"><table><tr><th></th><th>Tầng</th><th>Rối</th></tr>
+<tr><td>Phân bố $u$</td><td>$u_{max}\left(1-\frac{r^2}{r_0^2}\right)$</td><td>$u_{max}-\frac{u_*}k\ln\frac{r_0}y$</td></tr>
+<tr><td>$V/u_{max}$ <i class="t">251-7</i></td><td>0,5</td><td>0,80–0,85</td></tr>
+<tr><td>$u$ tại thành</td><td>0</td><td>0</td></tr></table></div></section>
+
+<section><h2>C5. Moody: λ phụ thuộc gì</h2>
+<ul><li>Tầng: $\lambda=\frac{64}{Re}$, chỉ $Re$ ($h_d\sim V$)</li>
+<li>Rối thành trơn: chỉ $Re$; $\lambda=\frac{0{,}316}{Re^{0,25}}$ ($h_d\sim V^{1,75}$)</li>
+<li>Rối thành nhám (quá độ): cả $Re$ và $\Delta/D$</li>
+<li>Nhám hoàn toàn (sức cản bình phương): <em>chỉ $\Delta/D$; $\Delta/D\uparrow$ thì $\lambda\uparrow$</em> ($h_d\sim V^2$) <i class="t">251-6</i></li></ul></section>
+
+<section><h2>C5. Đường năng, đường đo áp</h2>
+<div class="fig"><svg width="100" height="62" viewBox="0 0 100 62"><path class="b" d="M4 8H96"/><path d="M4 32C20 26 28 14 42 14S70 40 96 38"/><path d="M4 56H96" stroke-dasharray="7 3 1 3"/><path class="r" d="M42 8V14M84 8V38"/><text x="34" y="26">B</text><text x="86" y="26">C</text></svg>
+<div><p>Khoảng cách 2 đường $=\frac{\alpha V^2}{2g}$: <em>gần nhau thì $V$ nhỏ</em> <i class="t">252-7</i></p>
+<p>Đường năng luôn đi xuống (không bơm); đường đo áp có thể đi lên (ống mở rộng); đo áp thấp hơn trục ống: chân không</p></div></div></section>
+
+<section><h2>C5. Dạng bài đường ống</h2>
+<ul><li><b>Hướng chảy:</b> so $z+\frac p\gamma$ hai đầu, lớn → nhỏ; hiệu số $=h_f$; $V=\sqrt{\frac{2gDh_d}{\lambda L}}$ <i class="t">251-16</i></li>
+<li><b>Nối tiếp:</b> $Q$ bằng nhau, $H=(\sum S_i)Q^2\Rightarrow Q=\sqrt{H/\sum S_i}$</li>
+<li><b>Song song:</b> $h_1=h_2=H_{AB}$, $Q=\sum Q_i$; $\frac{Q_1}{Q_2}=\sqrt{\frac{S_2}{S_1}}=\sqrt{\frac{\lambda_2L_2}{\lambda_1L_1}}\left(\frac{D_1}{D_2}\right)^{2,5}=\frac{K_1}{K_2}\sqrt{\frac{L_2}{L_1}}$</li>
+<li><b>1 bể → 2 bể cùng mực:</b> $\frac{Q_C}{Q_B}=\sqrt{\frac{L_BD_C^5}{L_CD_B^5}}$ (cùng $\lambda$), rồi $\Delta z=h_{AJ}(Q_B+Q_C)+h_{JB}(Q_B)$ <i class="t">252-11</i></li>
+<li><b>3 bồn:</b> $z_C&lt;E_J&lt;z_A$. Thử $E_J=z_B$: nếu $Q'_A>Q'_C\Rightarrow E_J>z_B$ (bấm SOLVE $\sqrt{\frac{z_A-X}{S_1}}-\sqrt{\frac{X-z_B}{S_2}}-\sqrt{\frac{X-z_C}{S_3}}=0$); nếu $Q'_A&lt;Q'_C$ đổi dấu giữa thành $+$ <i class="t">252-6</i></li></ul>
+<div class="fig"><svg width="92" height="70" viewBox="0 0 92 70"><path d="M4 14V34H36V14"/><path class="b" d="M4 20H36"/><path d="M24 28L52 6L76 64"/><path class="r" d="M40 6V20M37 9l3-4 3 4M37 17l3 4 3-4"/><text x="29" y="13">a</text><text x="56" y="10">đỉnh</text><text x="80" y="66">ra</text></svg>
+<div><p><b>Xi-phông</b> <i class="t">251-17</i>: (1) thoáng → đỉnh, $p$ <em>tuyệt đối</em>: $\frac{p_a-p_{bh}}\gamma=a+\frac{V^2}{2g}\left(1+\lambda\frac{L_1}D\right)$</p>
+<p>(2) thoáng → ra: $H=\frac{V^2}{2g}\left(1+\lambda\frac LD\right)$, $H$ tính từ mặt thoáng</p></div></div></section>
+
+<section><h2>C6. Kênh hở</h2>
+<p>$V=\frac1nR^{2/3}\sqrt i$; $Q=\frac1nAR^{2/3}\sqrt i=K\sqrt i$; $i=\left(\frac{nQ}{AR^{2/3}}\right)^2$. $P$ <em>không tính mặt thoáng</em></p>
+<p>Đều: $J=J_p=i$; mặt thoáng hạ $iL$ <i class="t">251-19</i>. Cần: lăng trụ, $n$ const, $i>0$ const, kênh dài. Tìm $h$: SOLVE $\frac{A^{5/3}}{P^{2/3}}=\frac{nQ}{\sqrt i}$</p>
+<div class="tw"><table><tr><th></th><th>$B$</th><th>$A$</th><th>$P$</th></tr>
+<tr><td>Thang</td><td>$b+2mh$</td><td>$(b+mh)h$</td><td>$b+2h\sqrt{1+m^2}$</td></tr>
+<tr><td>Chữ nhật</td><td>$b$</td><td>$bh$</td><td>$b+2h$</td></tr>
+<tr><td>Tam giác</td><td>$2mh$</td><td>$mh^2$</td><td>$2h\sqrt{1+m^2}$</td></tr>
+<tr><td>Tròn, góc tâm $2\theta$</td><td>$2\sqrt{h(D-h)}$</td><td>$\frac{D^2}8(2\theta-\sin2\theta)$</td><td>$D\theta$</td></tr>
+<tr><td>Đáy nửa tròn + cao $a$ <i class="t">251-18</i></td><td>$2r$</td><td>$\frac{\pi r^2}2+2ra$</td><td>$\pi r+2a$</td></tr></table></div>
+<p>Tròn: $\cos\theta=1-\frac{2h}D$ (<em>rad</em>); đầy: $K_{ng}=\frac{\pi}{n}\frac{D^{8/3}}{4^{5/3}}$. Biết $B,b$: $m=\frac{B-b}{2h}$</p>
+<p><b>Lợi nhất thủy lực:</b> cùng $A$ thì <em>$Q$, $V$, $R$ max, $P$ min</em> <i class="t">252-10</i>; $\frac bh=2(\sqrt{1+m^2}-m)$; $R=\frac h2$ <i class="t">251-8</i>; chữ nhật $b=2h$. Cho $A$: $h=\sqrt{\frac A{\beta+m}}$, $b=\beta h$ <i class="t">252-14</i>. Nửa tròn là tốt nhất</p></section>
+
+<section><h2>C7. Hàm thế φ, hàm dòng ψ</h2>
+<p>$u_x=\frac{\partial\varphi}{\partial x}=\frac{\partial\psi}{\partial y}$; $u_y=\frac{\partial\varphi}{\partial y}=-\frac{\partial\psi}{\partial x}$; $u_r=\frac{\partial\varphi}{\partial r}=\frac1r\frac{\partial\psi}{\partial\theta}$; $u_\theta=\frac1r\frac{\partial\varphi}{\partial\theta}=-\frac{\partial\psi}{\partial r}$</p>
+<p>$\varphi$ cần không quay; $\psi$ cần không nén. $\Gamma_{AB}=\varphi_B-\varphi_A$; $q=|\psi_B-\psi_A|$; đường thế ⊥ đường dòng</p>
+<div class="tw"><table><tr><th></th><th>$\varphi$</th><th>$\psi$</th><th>Đường dòng</th></tr>
+<tr><td>Đều</td><td>$U_0x$</td><td>$U_0y$</td><td>// $Ox$</td></tr>
+<tr><td>Nguồn $q$ (hút $-q$)</td><td>$\frac q{2\pi}\ln r$</td><td>$\frac q{2\pi}\theta$</td><td>tia qua $O$</td></tr>
+<tr><td>Xoáy $\Gamma$</td><td>$\frac\Gamma{2\pi}\theta$</td><td>$-\frac\Gamma{2\pi}\ln r$</td><td>tròn đồng tâm</td></tr>
+<tr><td>Lưỡng cực $m_0$</td><td>$\frac{m_0}{2\pi}\frac x{r^2}$</td><td>$-\frac{m_0}{2\pi}\frac y{r^2}$</td><td>tròn qua $O$, <em>tâm trên $Oy$</em>; $\psi=0$ là $Ox$ <i class="t">252-5</i></td></tr></table></div>
+<ul><li>Tại $(x,y)$ cách tâm $(x_0,y_0)$ đoạn $(\Delta x,\Delta y)$: Nguồn $(u_x,u_y)=\frac q{2\pi r^2}(\Delta x,\Delta y)$; Xoáy $\Gamma>0$ (<em>ngược KĐH</em>): $(u_x,u_y)=\frac\Gamma{2\pi r^2}(-\Delta y,+\Delta x)$ <i class="t">252-17</i></li>
+<li>Áp suất thế lưu: $p_M-p_\infty=\frac12\rho(U_0^2-V_M^2)$. Góc $\theta$ (rad): $q=|u_r|r\theta$ <i class="t">251-20</i></li></ul></section>
+
+<section><h2>C7. Chồng chập</h2>
+<ul><li><b>Đều + nguồn</b> (nửa cố thể): điểm dừng $x_s=-\frac q{2\pi U}$; <em>$U\downarrow$ hoặc $q\uparrow$ thì xa nguồn</em> <i class="t">251-9</i>; $\psi_s=\frac q2$; nửa bề dày $a=\frac q{2U}$</li>
+<li><b>Đều + lưỡng cực</b> (trụ tròn): $r_0=\sqrt{\frac{m_0}{2\pi U_0}}$; $\psi=U_0r\sin\theta\left(1-\frac{r_0^2}{r^2}\right)$; $\varphi=U_0r\cos\theta\left(1+\frac{r_0^2}{r^2}\right)$. Mặt trụ: $u_\theta=-2U_0\sin\theta$, max $2U_0$; $p-p_0=\frac12\rho U_0^2(1-4\sin^2\theta)$; $p=p_0$ khi $\theta=30°$; lực = 0</li>
+<li><b>Trụ + xoáy:</b> $u_\theta=-2U_0\sin\theta+\frac\Gamma{2\pi r_0}$; điểm dừng $\sin\theta=\frac\Gamma{4\pi r_0U_0}$: $|\Gamma|<4\pi r_0U_0$ có 2, bằng có 1, lớn hơn thì rời mặt trụ; $F_x=0$, $F_y=-\rho U_0\Gamma L$</li></ul></section>
+
+<section><h2>C8. Lực cản, lực nâng</h2>
+<p>$F_D=\frac12C_D\rho U^2A$; $F_L=\frac12C_L\rho U^2A$. Lực cản // dòng tới, lực nâng ⊥</p>
+<ul><li>$A$: cầu, trụ, xe = diện tích <em>cản gió</em> (cầu $\frac{\pi D^2}4$); cánh, tấm = <em>mặt bằng</em> $c\cdot b$; tàu = diện tích ướt</li>
+<li>Tấm // dòng: cản ma sát; ⊥ dòng: cản áp suất; hình dạng = ma sát + áp suất. Lưu tuyến: $C_D$ nhỏ nhất</li>
+<li>Cánh: mặt dưới <em>$V$ nhỏ, $p$ lớn</em> <i class="t">251-10</i>. Tấm nghiêng: nâng $\sim p_1-p_2$, nhỏ nhất khi $p_2>0$ <i class="t">252-4</i></li>
+<li>Bay ngang đều: $Mg=\frac12C_L\rho V^2A$, lực đẩy = $F_D$ <i class="t">252-12</i>. Công suất $N=F_DU$</li>
+<li>Cầu rơi đều: $U=\sqrt{\frac{4gD|\rho_v-\rho_l|}{3C_D\rho_l}}$; $Re\le1$ (Stokes): $C_D=\frac{24}{Re}$, $F_D=3\pi\mu UD$, $U=\frac{(\rho_v-\rho_l)gD^2}{18\mu}$</li></ul>
+<div class="fig"><svg width="92" height="56" viewBox="0 0 92 56"><circle cx="50" cy="26" r="14"/><path d="M42 24A9 9 0 0 1 58 24M59 18v7l-6-2"/><path class="b" d="M88 8H70M74 5l-5 3 5 3M88 44H70M74 41l-5 3 5 3"/><path d="M6 26H26M22 23l5 3-5 3"/><text x="6" y="20">V0</text><text x="74" y="29">gió</text><path class="r" d="M50 40V54M47 50l3 5 3-5"/></svg>
+<div><p><b>Bóng xoáy</b> <i class="t">251-21</i>: $\omega=2\pi n$, tra $C_L$ theo $\frac{r\omega}{V_0}$. Gió ngược chiều bay; phía mặt bóng quay <em>cùng chiều gió</em> thì $p$ nhỏ, lực hướng về phía đó. Bay sang phải, quay cùng kim đồng hồ: <em>xuống</em></p></div></div></section>
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script>
+renderMathInElement(document.body,{delimiters:[{left:"$",right:"$",display:false}],throwOnError:false,strict:false,macros:{}});
+(function(){
+  var K="ci2003_cheat_v1",done={},secs=[].slice.call(document.querySelectorAll("section"));
+  try{done=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+  function show(){document.getElementById("prog").textContent="Đã chép "+secs.filter(function(s){return s.classList.contains("done")}).length+"/"+secs.length+" ô"}
+  secs.forEach(function(s,i){
+    var h=s.querySelector("h2"),c=document.createElement("input");c.type="checkbox";c.title="Đánh dấu đã chép";c.setAttribute("aria-label","Đã chép: "+h.textContent);
+    c.checked=!!done[i];s.classList.toggle("done",c.checked);h.appendChild(c);
+    c.addEventListener("change",function(){done[i]=c.checked;s.classList.toggle("done",c.checked);try{localStorage.setItem(K,JSON.stringify(done))}catch(e){}show()});
+  });show();
+})();
+</script>
+</body>
+</html>
